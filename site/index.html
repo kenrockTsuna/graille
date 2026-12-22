@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Graille</title>
+<meta name="description" content="Les promos fast-food du jour autour de Toulouse">
+<meta name="theme-color" content="#131313">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Graille">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ecran">
+  <header>
+    <button id="lieu" type="button" aria-haspopup="dialog">
+      <span id="lieu-nom"><span>Toulouse</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+      <span id="lieu-rayon">10 km</span>
+    </button>
+    <div id="types" role="group" aria-label="Type de resto"></div>
+  </header>
+  <p id="alerte" role="status" hidden></p>
+  <main id="liste" tabindex="-1"></main>
+</div>
+
+<nav id="onglets" aria-label="Rubriques">
+  <button type="button" data-onglet="offres">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.500 13.300 13.300 20.500a1.800 1.800 0 0 1-2.600 0L3.500 13.300V3.500h9.800l7.200 7.200a1.800 1.800 0 0 1 0 2.600Z"/><path d="M8 8h.01"/></svg>
+    <span>Offres</span><b></b>
+  </button>
+  <button type="button" data-onglet="averifier">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.600 2.600 0 0 1 5 .8c0 1.700-2.500 2.200-2.500 3.700M12 17h.01"/></svg>
+    <span>À vérifier</span><b></b>
+  </button>
+  <button type="button" data-onglet="restos">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21v-7M17 14c-2 0-3-2-3-5s1-6 3-6v11Z"/></svg>
+    <span>Restos</span><b></b>
+  </button>
+</nav>
+
+<section id="fiche" tabindex="-1" hidden></section>
+
+<dialog id="choix" aria-labelledby="choix-titre">
+  <div class="choix-tete">
+    <h2 id="choix-titre">Tu es où ?</h2>
+    <button type="button" class="rond" id="choix-fermer" aria-label="Fermer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <input id="recherche" type="search" aria-label="Ville, quartier, ciné ou bowling" placeholder="Ville, quartier, ciné, bowling" autocomplete="off" enterkeyhint="search">
+  <button type="button" class="rang" id="gps">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 4 11l7 2 2 7 7-16Z"/></svg><span>Utiliser ma position</span>
+  </button>
+  <ul id="resultats"></ul>
+  <label for="rayon" class="distance">Distance max <output id="rayon-valeur" for="rayon"></output></label>
+  <input id="rayon" type="range" min="1" max="15" step="1">
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

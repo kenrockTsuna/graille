@@ -1,0 +1,86 @@
+// Logique pure, sans affichage : testée par test/regles.test.mjs
+
+export function distanceKm(a, b) {
+  const rad = Math.PI / 180;
+  const h = Math.sin((b.lat - a.lat) * rad / 2) ** 2
+    + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin((b.lon - a.lon) * rad / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+
+export function autour(restos, centre, rayon, type) {
+  return restos
+    .filter((r) => type === 'tout' || r.types.includes(type))
+    .map((r) => ({ ...r, km: distanceKm(centre, r) }))
+    .filter((r) => r.km <= rayon)
+    .sort((a, b) => a.km - b.km);
+}
+
+export function lienSur(url) {
+  try {
+    return new URL(url).protocol === 'https:' ? url : null;
+  } catch {
+    return null;
+  }
+}
+
+const jourParis = (date) => date.toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
+const dateValide = (j) => /^\d{4}-\d\d-\d\d$/.test(j ?? '') && !Number.isNaN(Date.parse(j));
+const JOUR = 86400000;
+
+export function classer(o, maintenant) {
+  const cachee = { statut: 'cachee' };
+  const jour = jourParis(maintenant);
+  if (!lienSur(o.source?.url) || o.zone === 'ailleurs') return cachee;
+  if (dateValide(o.fin) && o.fin < jour) return cachee;
+  if (dateValide(o.debut) && o.debut > jour) return cachee;
+
+  // 26 h : tient jusqu'à la mise à jour du lendemain matin.
+  const age = maintenant - Date.parse(o.verifieeLe);
+  const vueCeMatin = Boolean(o.source.officielle) && age >= 0 && age < 26 * 3600000;
+  const finConnue = dateValide(o.fin) || vueCeMatin;
+  if (!finConnue) {
+    if (!dateValide(o.datePost)) return cachee;
+    if (Date.parse(jour) - Date.parse(o.datePost) > 30 * JOUR) return cachee;
+  }
+
+  const doutes = [];
+  if (!finConnue) doutes.push('date de fin inconnue');
+  if (o.debut && !dateValide(o.debut)) doutes.push('date de début inconnue');
+  if (o.zone !== 'toulouse') doutes.push('pas sûr que ce soit valable à Toulouse');
+  return doutes.length ? { statut: 'a_verifier', raison: doutes.join(', ') } : { statut: 'confirmee' };
+}
+
+// restosProches : résultat de autour(), donc déjà trié par distance.
+export function offresAutour(offres, restosProches, maintenant) {
+  const confirmees = [];
+  const aVerifier = [];
+  for (const o of offres) {
+    const resto = restosProches.find((r) => o.restoIds.includes(r.id));
+    if (!resto) continue;
+    const { statut, raison } = classer(o, maintenant);
+    if (statut === 'confirmee') confirmees.push({ ...o, resto });
+    if (statut === 'a_verifier') aVerifier.push({ ...o, resto, raison });
+  }
+  const parDistance = (a, b) => a.resto.km - b.resto.km;
+  return { confirmees: confirmees.sort(parDistance), aVerifier: aVerifier.sort(parDistance) };
+}
+
+const simplifier = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[-'’]/g, ' ').trim();
+
+export function chercherLieux(lieux, texte) {
+  const q = simplifier(texte);
+  return lieux
+    .filter((l) => simplifier(l.nom).includes(q))
+    .sort((a, b) => simplifier(b.nom).startsWith(q) - simplifier(a.nom).startsWith(q));
+}
+
+// Gabarit HTML : tout ce qui est inséré est échappé, sauf un autre gabarit html``.
+class Html extends String {}
+const CARACTERES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+function inserer(v) {
+  if (v instanceof Html) return v;
+  if (Array.isArray(v)) return v.map(inserer).join('');
+  if (v == null || v === false) return '';
+  return String(v).replace(/[&<>"']/g, (c) => CARACTERES[c]);
+}
+export const html = (morceaux, ...valeurs) => new Html(String.raw({ raw: morceaux }, ...valeurs.map(inserer)));

@@ -1,0 +1,232 @@
+{
+ "maj": "2026-12-22T19:19:34.082Z",
+ "restos": [
+  {
+   "id": "ex1",
+   "nom": "Exemple Burger",
+   "types": [
+    "burger"
+   ],
+   "lat": 43.6052,
+   "lon": 1.4462,
+   "adresse": "1 rue de l'Exemple, Toulouse",
+   "horaires": "Mo-Su 11:30-23:30",
+   "exemple": true
+  },
+  {
+   "id": "ex2",
+   "nom": "Exemple Pizza",
+   "types": [
+    "pizza"
+   ],
+   "lat": 43.6098,
+   "lon": 1.4985,
+   "adresse": "1 rue de l'Exemple, Balma",
+   "horaires": "Mo-Su 11:30-23:30",
+   "exemple": true
+  },
+  {
+   "id": "ex3",
+   "nom": "Exemple Crousty",
+   "types": [
+    "crousty"
+   ],
+   "lat": 43.6361,
+   "lon": 1.3902,
+   "adresse": "1 rue de l'Exemple, Blagnac",
+   "horaires": "Mo-Su 11:30-23:30",
+   "exemple": true
+  },
+  {
+   "id": "ex4",
+   "nom": "Exemple Tacos",
+   "types": [
+    "tacos"
+   ],
+   "lat": 43.5405,
+   "lon": 1.4041,
+   "adresse": "1 rue de l'Exemple, Portet-sur-Garonne",
+   "horaires": "Mo-Su 11:30-23:30",
+   "exemple": true
+  },
+  {
+   "id": "ex5",
+   "nom": "Exemple Kebab",
+   "types": [
+    "kebab"
+   ],
+   "lat": 43.6112,
+   "lon": 1.3369,
+   "adresse": "1 rue de l'Exemple, Colomiers",
+   "horaires": "Mo-Su 11:30-23:30",
+   "exemple": true
+  }
+ ],
+ "offres": [
+  {
+   "id": "ex1",
+   "restoIds": [
+    "ex1"
+   ],
+   "zone": "toulouse",
+   "datePost": "2026-12-20",
+   "exemple": true,
+   "titre": "1 burger acheté = 1 burger offert",
+   "accroche": "1 acheté = 1 offert",
+   "achete": "1 burger steak haché au choix",
+   "obtient": "1 burger identique ou moins cher, offert",
+   "conditions": "Sur place et à emporter. Hors menus.",
+   "fin": "2027-01-16",
+   "source": {
+    "url": "https://www.tiktok.com/"
+   }
+  },
+  {
+   "id": "ex2",
+   "restoIds": [
+    "ex2"
+   ],
+   "zone": "toulouse",
+   "datePost": "2026-12-20",
+   "exemple": true,
+   "titre": "La grande pizza à moitié prix",
+   "achete": "1 grande pizza au choix",
+   "obtient": "La même, à moitié prix",
+   "prixAvant": 14,
+   "prixApres": 7,
+   "conditions": "À emporter, du lundi au jeudi.",
+   "fin": "2027-01-31",
+   "source": {
+    "url": "https://www.instagram.com/"
+   }
+  },
+  {
+   "id": "ex3",
+   "restoIds": [
+    "ex3"
+   ],
+   "zone": "toulouse",
+   "datePost": "2026-12-20",
+   "exemple": true,
+   "titre": "Menu croustille à 5 €",
+   "achete": "Menu croustille, frites et boisson",
+   "obtient": "Le menu complet",
+   "prixAvant": 10,
+   "prixApres": 5,
+   "conditions": "Un menu par personne.",
+   "fin": "2027-01-21",
+   "source": {
+    "url": "https://www.youtube.com/"
+   }
+  },
+  {
+   "id": "ex4",
+   "restoIds": [
+    "ex4"
+   ],
+   "zone": "toulouse",
+   "datePost": "2026-12-20",
+   "exemple": true,
+   "titre": "Tacos 2 viandes au prix du 1 viande",
+   "prixAvant": 9.5,
+   "prixApres": 7.5,
+   "achete": "1 tacos 2 viandes",
+   "obtient": "Le prix du tacos 1 viande",
+   "fin": null,
+   "source": {
+    "url": "https://x.com/"
+   }
+  },
+  {
+   "id": "ex5",
+   "restoIds": [
+    "ex5"
+   ],
+   "zone": "inconnue",
+   "datePost": "2026-12-20",
+   "exemple": true,
+   "titre": "Boisson offerte avec chaque kebab",
+   "accroche": "Boisson offerte",
+   "achete": "1 kebab frites",
+   "obtient": "1 canette offerte",
+   "fin": "2027-01-11",
+   "source": {
+    "url": "https://example.com/"
+   }
+  }
+ ],
+ "cartes": {
+  "ex1": {
+   "date": "2026-12-20",
+   "sections": [
+    {
+     "nom": "Burgers",
+     "plats": [
+      {
+       "nom": "Le Classique",
+       "prix": 8.5,
+       "description": "Steak haché, cheddar, oignons, cornichons"
+      },
+      {
+       "nom": "Le Double",
+       "prix": 10.9,
+       "description": "Deux steaks hachés, double cheddar"
+      }
+     ]
+    },
+    {
+     "nom": "À côté",
+     "plats": [
+      {
+       "nom": "Frites maison",
+       "prix": 3
+      },
+      {
+       "nom": "Boisson 33 cl",
+       "prix": 2
+      }
+     ]
+    }
+   ]
+  },
+  "ex2": {
+   "date": "2026-12-20",
+   "sections": [
+    {
+     "nom": "Pizzas",
+     "plats": [
+      {
+       "nom": "Margherita",
+       "prix": 10,
+       "description": "Tomate, mozzarella, basilic"
+      },
+      {
+       "nom": "Reine",
+       "prix": 14,
+       "description": "Tomate, mozzarella, jambon, champignons"
+      }
+     ]
+    }
+   ]
+  },
+  "ex3": {
+   "date": "2026-12-20",
+   "sections": [
+    {
+     "nom": "Croustilles",
+     "plats": [
+      {
+       "nom": "Menu croustille",
+       "prix": 10,
+       "description": "Poulet croustillant, riz, sauce, frites, boisson"
+      },
+      {
+       "nom": "Croustille seul",
+       "prix": 7.5
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
