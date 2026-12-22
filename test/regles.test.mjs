@@ -41,6 +41,17 @@ test('sans lien https : cachée', () => {
   assert.equal(statut({ source: undefined }), 'cachee');
 });
 
+test('offre du mardi : visible le mardi seulement, à l’heure de Paris', () => {
+  const mardi = { jours: [2] };
+  assert.equal(statut(mardi, new Date('2026-12-22T00:01:00+01:00')), 'confirmee');
+  assert.equal(statut(mardi, new Date('2026-12-22T23:59:00+01:00')), 'confirmee');
+  assert.equal(statut(mardi, new Date('2026-12-23T00:01:00+01:00')), 'cachee');
+  assert.equal(statut({ jours: [7], fin: '2026-12-31' }, new Date('2026-12-27T12:00:00+01:00')), 'confirmee');
+  assert.equal(statut({ jours: ['mardi'] }), 'a_verifier');
+  assert.equal(statut({ jours: 'mardi' }), 'a_verifier');
+  assert.equal(statut({ jours: [] }), 'a_verifier');
+});
+
 test('sans date de fin : à vérifier 30 jours, puis cachée', () => {
   assert.equal(statut({ fin: null, datePost: '2026-11-22' }), 'a_verifier');
   assert.equal(statut({ fin: null, datePost: '2026-11-21' }), 'cachee');

@@ -49,7 +49,7 @@ async function charger() {
 // --- Petits formats ---
 const euros = (n) => n.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR', minimumFractionDigits: Number.isInteger(n) ? 0 : 2 });
 const distance = (km) => (km < 1 ? `${Math.max(50, Math.round(km * 20) * 50)} m` : `${km.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} km`);
-const date = (d) => new Date(d).toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'long' });
+const date = (d) => new Date(d).toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'long', ...(new Date(d).getFullYear() > new Date().getFullYear() + 1 && { year: 'numeric' }) });
 const dateHeure = (d) => new Date(d).toLocaleString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 const JOURS = { Mo: 'lun', Tu: 'mar', We: 'mer', Th: 'jeu', Fr: 'ven', Sa: 'sam', Su: 'dim', PH: 'fériés', off: 'fermé', closed: 'fermé' };
 const horaires = (h) => h.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH|off|closed)\b/g, (j) => JOURS[j]).replace(/;\s*/g, ' · ');
@@ -57,23 +57,26 @@ const genres = (r) => r.types.map((t) => TYPES[t]).join(', ');
 
 // Photos d'illustration : distribuées à tour de rôle, pour que deux voisins n'aient pas la même.
 const numeros = new Map();
-function illus(r, dossier = 'photos') {
-  if (!numeros.has(r.id)) numeros.set(r.id, numeros.size % 6 + 1);
+function illus(r, dossier = 'photos', cle = r.id) {
+  if (!numeros.has(cle)) numeros.set(cle, numeros.size % 6 + 1);
   const type = r.types.includes(etat.type) ? etat.type : r.types[0];
-  return `${dossier}/${type}-${numeros.get(r.id)}.webp`;
+  return `${dossier}/${type}-${numeros.get(cle)}.webp`;
 }
 const mini = (r) => illus(r, 'photos/mini');
-const quand = (o) => (o.raison ? (o.datePost ? `Posté le ${date(o.datePost)}` : 'Date du post inconnue')
-  : o.fin ? `Jusqu’au ${date(o.fin)}` : 'Vue ce matin sur la page officielle');
+const SEMAINE = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+const quand = (o) => [
+  !o.raison && o.jours && `Le ${o.jours.map((n) => SEMAINE[n - 1]).join(', ')} seulement`,
+  o.raison ? (o.datePost ? `Posté le ${date(o.datePost)}` : 'Date du post inconnue')
+    : o.fin ? `Jusqu’au ${date(o.fin)}` : `Vérifiée le ${date(o.verifieeLe)}`,
+].filter(Boolean).join(' · ');
 
-const photo = (o, r) => html`<img src="${lienSur(o.photo) ?? illus(r)}" data-secours="${illus(r)}" alt="" loading="lazy">`;
+const photo = (o, r) => html`<img src="${lienSur(o.photo) ?? illus(r, 'photos', o.id)}" data-secours="${illus(r, 'photos', o.id)}" alt="" loading="lazy">`;
 const mention = (o) => !lienSur(o.photo) && html`<span class="mention">Photo d’illustration</span>`;
 const promo = (o) => {
   const texte = o.accroche ?? (o.prixAvant > o.prixApres && `-${Math.round((1 - o.prixApres / o.prixAvant) * 100)} %`);
   return texte && html`<span class="promo">${texte}</span>`;
 };
 const prix = (o) => o.prixApres != null && html`<span class="prix">${euros(o.prixApres)}${o.prixAvant != null && html`<s>${euros(o.prixAvant)}</s>`}</span>`;
-const exemple = (x) => x.exemple && html`<span class="exemple">Exemple</span>`;
 
 // Une photo distante peut disparaître : on retombe sur l'illustration.
 document.addEventListener('error', ({ target: i }) => {
@@ -83,7 +86,7 @@ document.addEventListener('error', ({ target: i }) => {
 // --- Listes ---
 const carteOffre = (o) => html`
   <button type="button" class="offre" data-ouvrir="offre/${o.id}">
-    <span class="photo">${photo(o, o.resto)}${exemple(o)}${promo(o)}</span>
+    <span class="photo">${photo(o, o.resto)}${promo(o)}</span>
     <span class="texte">
       <strong>${o.titre}</strong>${prix(o)}
       <span class="infos">${o.resto.nom} · ${distance(o.resto.km)}</span>
@@ -167,7 +170,7 @@ const ligne = (nom, valeur) => valeur && html`<div><dt>${nom}</dt><dd>${valeur}<
 function ficheOffre(o) {
   const url = lienSur(o.source.url);
   return html`<div class="corps">${retour}
-    <div class="photo">${photo(o, o.resto)}${exemple(o)}${promo(o)}${mention(o)}</div>
+    <div class="photo">${photo(o, o.resto)}${promo(o)}${mention(o)}</div>
     <div class="bloc"><h1>${o.titre}</h1>${prix(o)}
       <p class="infos">${o.resto.nom} · ${distance(o.resto.km)}<br>${quand(o)}</p>
       ${o.raison && html`<p class="avis">À vérifier : ${o.raison}. Regarde la source ou appelle avant d’y aller.</p>`}
@@ -185,7 +188,7 @@ function ficheResto(r) {
   const carte = donnees.cartes[r.id];
   const page = lienSur(carte?.source ?? r.site);
   return html`<div class="corps">${retour}
-    <div class="photo">${photo({}, r)}${exemple(r)}${mention({})}</div>
+    <div class="photo">${photo({}, r)}${mention({})}</div>
     <div class="bloc"><h1>${r.nom}</h1><p class="infos">${genres(r)} · ${distance(r.km)}</p></div>
     ${confirmees.length > 0 && html`<div class="bloc"><h2>En promo</h2>${confirmees.map(ligneOffre)}</div>`}
     ${aVerifier.length > 0 && html`<div class="bloc"><h2>À vérifier</h2>${aVerifier.map(ligneOffre)}</div>`}

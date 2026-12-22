@@ -26,6 +26,8 @@ export function lienSur(url) {
 const jourParis = (date) => date.toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
 const dateValide = (j) => /^\d{4}-\d\d-\d\d$/.test(j ?? '') && !Number.isNaN(Date.parse(j));
 const JOUR = 86400000;
+// Jours de validité : 1 = lundi … 7 = dimanche.
+const joursValides = (j) => Array.isArray(j) && j.length > 0 && j.every((n) => Number.isInteger(n) && n >= 1 && n <= 7);
 
 export function classer(o, maintenant) {
   const cachee = { statut: 'cachee' };
@@ -33,6 +35,7 @@ export function classer(o, maintenant) {
   if (!lienSur(o.source?.url) || o.zone === 'ailleurs') return cachee;
   if (dateValide(o.fin) && o.fin < jour) return cachee;
   if (dateValide(o.debut) && o.debut > jour) return cachee;
+  if (joursValides(o.jours) && !o.jours.includes(new Date(jour).getUTCDay() || 7)) return cachee;
 
   // 26 h : tient jusqu'à la mise à jour du lendemain matin.
   const age = maintenant - Date.parse(o.verifieeLe);
@@ -46,6 +49,7 @@ export function classer(o, maintenant) {
   const doutes = [];
   if (!finConnue) doutes.push('date de fin inconnue');
   if (o.debut && !dateValide(o.debut)) doutes.push('date de début inconnue');
+  if (o.jours != null && !joursValides(o.jours)) doutes.push('jours de validité inconnus');
   if (o.zone !== 'toulouse') doutes.push('pas sûr que ce soit valable à Toulouse');
   return doutes.length ? { statut: 'a_verifier', raison: doutes.join(', ') } : { statut: 'confirmee' };
 }

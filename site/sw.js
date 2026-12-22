@@ -1,5 +1,5 @@
 // Hors ligne : on garde une copie de l'appli et des dernières offres.
-const CACHE = 'graille-5';
+const CACHE = 'graille-6';
 const FICHIERS = ['./', 'style.css', 'app.js', 'regles.js', 'manifest.webmanifest', 'icones/icone-192.png',
   'police/figtree.woff2',
   ...['burger', 'kebab', 'tacos', 'pizza', 'crousty', 'autres'].flatMap((t) => [1, 2, 3, 4, 5, 6].map((n) => `photos/mini/${t}-${n}.webp`)),

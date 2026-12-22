@@ -1,232 +1,207 @@
 {
- "maj": "2026-12-22T19:19:34.082Z",
+ "maj": "2026-12-22T21:36:00+01:00",
  "restos": [
   {
-   "id": "ex1",
-   "nom": "Exemple Burger",
-   "types": [
-    "burger"
-   ],
-   "lat": 43.6052,
-   "lon": 1.4462,
-   "adresse": "1 rue de l'Exemple, Toulouse",
-   "horaires": "Mo-Su 11:30-23:30",
-   "exemple": true
-  },
-  {
-   "id": "ex2",
-   "nom": "Exemple Pizza",
+   "id": "dominos-31300",
+   "nom": "Domino's",
    "types": [
     "pizza"
    ],
-   "lat": 43.6098,
-   "lon": 1.4985,
-   "adresse": "1 rue de l'Exemple, Balma",
-   "horaires": "Mo-Su 11:30-23:30",
-   "exemple": true
-  },
-  {
-   "id": "ex3",
-   "nom": "Exemple Crousty",
-   "types": [
-    "crousty"
-   ],
-   "lat": 43.6361,
-   "lon": 1.3902,
-   "adresse": "1 rue de l'Exemple, Blagnac",
-   "horaires": "Mo-Su 11:30-23:30",
-   "exemple": true
-  },
-  {
-   "id": "ex4",
-   "nom": "Exemple Tacos",
-   "types": [
-    "tacos"
-   ],
-   "lat": 43.5405,
-   "lon": 1.4041,
-   "adresse": "1 rue de l'Exemple, Portet-sur-Garonne",
-   "horaires": "Mo-Su 11:30-23:30",
-   "exemple": true
-  },
-  {
-   "id": "ex5",
-   "nom": "Exemple Kebab",
-   "types": [
-    "kebab"
-   ],
-   "lat": 43.6112,
-   "lon": 1.3369,
-   "adresse": "1 rue de l'Exemple, Colomiers",
-   "horaires": "Mo-Su 11:30-23:30",
-   "exemple": true
+   "lat": 43.59863,
+   "lon": 1.41836,
+   "adresse": "80 avenue de Grande-Bretagne, Toulouse",
+   "site": "https://www.dominos.fr/magasin/toulouse-grande-bretagne_31300"
   }
  ],
  "offres": [
   {
-   "id": "ex1",
+   "id": "kfc-mardi",
    "restoIds": [
-    "ex1"
+    "n7020605612",
+    "w84373752",
+    "w139281195",
+    "w74574380",
+    "n1372862179",
+    "n803395411",
+    "w75067567",
+    "n467781044",
+    "w64414364",
+    "w966971079",
+    "w212947796",
+    "w197727215"
    ],
    "zone": "toulouse",
-   "datePost": "2026-12-20",
-   "exemple": true,
-   "titre": "1 burger acheté = 1 burger offert",
-   "accroche": "1 acheté = 1 offert",
-   "achete": "1 burger steak haché au choix",
-   "obtient": "1 burger identique ou moins cher, offert",
-   "conditions": "Sur place et à emporter. Hors menus.",
-   "fin": "2027-01-16",
-   "source": {
-    "url": "https://www.tiktok.com/"
-   }
-  },
-  {
-   "id": "ex2",
-   "restoIds": [
-    "ex2"
+   "titre": "Tenders ou Hot Wings",
+   "prixApres": 8.95,
+   "achete": "Un seul choix : 10 Tenders + 2 sauces, ou 14 Hot Wings, ou 5 Tenders + 6 Hot Wings + 1 sauce",
+   "obtient": "Le lot au choix à 8,95 €",
+   "conditions": "Le mardi uniquement, dans tous les KFC de France métropolitaine. Dans la limite des stocks, non cumulable.",
+   "jours": [
+    2
    ],
-   "zone": "toulouse",
-   "datePost": "2026-12-20",
-   "exemple": true,
-   "titre": "La grande pizza à moitié prix",
-   "achete": "1 grande pizza au choix",
-   "obtient": "La même, à moitié prix",
-   "prixAvant": 14,
-   "prixApres": 7,
-   "conditions": "À emporter, du lundi au jeudi.",
-   "fin": "2027-01-31",
-   "source": {
-    "url": "https://www.instagram.com/"
-   }
-  },
-  {
-   "id": "ex3",
-   "restoIds": [
-    "ex3"
-   ],
-   "zone": "toulouse",
-   "datePost": "2026-12-20",
-   "exemple": true,
-   "titre": "Menu croustille à 5 €",
-   "achete": "Menu croustille, frites et boisson",
-   "obtient": "Le menu complet",
-   "prixAvant": 10,
-   "prixApres": 5,
-   "conditions": "Un menu par personne.",
-   "fin": "2027-01-21",
-   "source": {
-    "url": "https://www.youtube.com/"
-   }
-  },
-  {
-   "id": "ex4",
-   "restoIds": [
-    "ex4"
-   ],
-   "zone": "toulouse",
-   "datePost": "2026-12-20",
-   "exemple": true,
-   "titre": "Tacos 2 viandes au prix du 1 viande",
-   "prixAvant": 9.5,
-   "prixApres": 7.5,
-   "achete": "1 tacos 2 viandes",
-   "obtient": "Le prix du tacos 1 viande",
    "fin": null,
+   "verifieeLe": "2026-12-22T21:36:00+01:00",
    "source": {
-    "url": "https://x.com/"
+    "url": "https://www.kfc.fr/conditions-offre",
+    "officielle": true
    }
   },
   {
-   "id": "ex5",
+   "id": "kfc-coupon",
    "restoIds": [
-    "ex5"
+    "n7020605612",
+    "w84373752",
+    "w139281195",
+    "w74574380",
+    "n1372862179",
+    "n803395411",
+    "w75067567",
+    "n467781044",
+    "w64414364",
+    "w966971079",
+    "w212947796",
+    "w197727215"
    ],
-   "zone": "inconnue",
-   "datePost": "2026-12-20",
-   "exemple": true,
-   "titre": "Boisson offerte avec chaque kebab",
-   "accroche": "Boisson offerte",
-   "achete": "1 kebab frites",
-   "obtient": "1 canette offerte",
-   "fin": "2027-01-11",
+   "zone": "toulouse",
+   "titre": "Bucket avec le coupon fidélité",
+   "prixApres": 8.95,
+   "achete": "Un seul choix : 10 Tenders + 2 sauces, ou 14 Hot Wings, ou 5 Tenders + 6 Hot Wings + 1 sauce",
+   "obtient": "Le lot au choix à 8,95 €",
+   "conditions": "Il faut avoir reçu le coupon du Colonel Club, le programme de fidélité KFC. Un coupon par jour et par membre. Pas en livraison.",
+   "debut": "2026-12-16",
+   "fin": "2026-12-23",
+   "verifieeLe": "2026-12-22T21:36:00+01:00",
    "source": {
-    "url": "https://example.com/"
+    "url": "https://www.kfc.fr/conditions-offre",
+    "officielle": true
+   }
+  },
+  {
+   "id": "kfc-etudiant",
+   "restoIds": [
+    "n7020605612",
+    "w84373752",
+    "w139281195",
+    "w74574380",
+    "n1372862179",
+    "n803395411",
+    "w75067567",
+    "n467781044",
+    "w64414364",
+    "w966971079",
+    "w212947796",
+    "w197727215"
+   ],
+   "zone": "toulouse",
+   "titre": "Étudiants : 1 produit offert avec un menu XL",
+   "accroche": "1 produit offert",
+   "achete": "1 menu XL (hors « petits plaisirs »)",
+   "obtient": "Au choix : Double Tenders BBQ, Crispy Deal Tenders ou Fish, 5 onion rings, 2 Tenders + 1 sauce, 3 Hot Wings ou 1 sundae",
+   "conditions": "Réservé aux étudiants, dans les restaurants participants (aucun KFC de Toulouse ou alentours dans la liste des exclus). Pas en livraison ni en click & collect. Non cumulable.",
+   "fin": null,
+   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "source": {
+    "url": "https://www.kfc.fr/conditions-offre",
+    "officielle": true
+   }
+  },
+  {
+   "id": "bnw-lundi",
+   "restoIds": [
+    "n5981059340"
+   ],
+   "zone": "toulouse",
+   "titre": "Menu burger surprise",
+   "prixAvant": 14.9,
+   "prixApres": 8.95,
+   "achete": "1 menu « Black Monday » sur leur site de commande",
+   "obtient": "1 burger surprise de la carte, des frites et une boisson",
+   "conditions": "Le lundi de 18 h à 22 h, en commandant sur leur site.",
+   "jours": [
+    1
+   ],
+   "fin": null,
+   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "source": {
+    "url": "https://commandes-bnwburger-toulouse.com/order/",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-chaubet",
+   "restoIds": [
+    "n6297653187"
+   ],
+   "zone": "toulouse",
+   "titre": "Pizza Large + accompagnement + boisson",
+   "prixApres": 20,
+   "achete": "1 pizza Large, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
+   "conditions": "Uniquement dans ce Domino's.",
+   "fin": "2028-01-01",
+   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-grande-bretagne",
+   "restoIds": [
+    "dominos-31300"
+   ],
+   "zone": "toulouse",
+   "titre": "Pizza Large + accompagnement + boisson",
+   "prixApres": 20,
+   "achete": "1 pizza Large, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
+   "conditions": "Uniquement dans ce Domino's.",
+   "fin": "2028-01-01",
+   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-grande-bretagne_31300",
+    "officielle": true
+   }
+  },
+  {
+   "id": "bnw-990",
+   "restoIds": [
+    "n5981059340"
+   ],
+   "zone": "toulouse",
+   "titre": "Menu burger",
+   "prixApres": 9.9,
+   "achete": "1 menu burger de la sélection",
+   "obtient": "Le menu à 9,90 €",
+   "conditions": "Annoncé sur leur TikTok fin novembre. Leur site affiche encore des menus à 9,90 €, mais avec des dates de juin : demande avant de commander.",
+   "fin": null,
+   "datePost": "2026-11-27",
+   "source": {
+    "url": "https://www.tiktok.com/@blackandwhiteburger.31/video/7712805544834223393"
+   }
+  },
+  {
+   "id": "boum-lundi",
+   "restoIds": [
+    "w74687870",
+    "w75006710",
+    "w74694495"
+   ],
+   "zone": "toulouse",
+   "titre": "3 longs burgers + frites + 2 Pepsi",
+   "prixApres": 9.9,
+   "achete": "La box du lundi",
+   "obtient": "3 longs burgers, 1 frites, 1 sauce et 2 canettes de Pepsi",
+   "conditions": "À Bagatelle, Colomiers et Vauquelin. Annoncée pour le lundi 21 décembre : appelle pour savoir si elle revient ce lundi.",
+   "jours": [
+    1
+   ],
+   "fin": null,
+   "datePost": "2026-12-20",
+   "source": {
+    "url": "https://www.instagram.com/monboum__/reel/DhLgfhOo63v/"
    }
   }
  ],
- "cartes": {
-  "ex1": {
-   "date": "2026-12-20",
-   "sections": [
-    {
-     "nom": "Burgers",
-     "plats": [
-      {
-       "nom": "Le Classique",
-       "prix": 8.5,
-       "description": "Steak haché, cheddar, oignons, cornichons"
-      },
-      {
-       "nom": "Le Double",
-       "prix": 10.9,
-       "description": "Deux steaks hachés, double cheddar"
-      }
-     ]
-    },
-    {
-     "nom": "À côté",
-     "plats": [
-      {
-       "nom": "Frites maison",
-       "prix": 3
-      },
-      {
-       "nom": "Boisson 33 cl",
-       "prix": 2
-      }
-     ]
-    }
-   ]
-  },
-  "ex2": {
-   "date": "2026-12-20",
-   "sections": [
-    {
-     "nom": "Pizzas",
-     "plats": [
-      {
-       "nom": "Margherita",
-       "prix": 10,
-       "description": "Tomate, mozzarella, basilic"
-      },
-      {
-       "nom": "Reine",
-       "prix": 14,
-       "description": "Tomate, mozzarella, jambon, champignons"
-      }
-     ]
-    }
-   ]
-  },
-  "ex3": {
-   "date": "2026-12-20",
-   "sections": [
-    {
-     "nom": "Croustilles",
-     "plats": [
-      {
-       "nom": "Menu croustille",
-       "prix": 10,
-       "description": "Poulet croustillant, riz, sauce, frites, boisson"
-      },
-      {
-       "nom": "Croustille seul",
-       "prix": 7.5
-      }
-     ]
-    }
-   ]
-  }
- }
+ "cartes": {}
 }
