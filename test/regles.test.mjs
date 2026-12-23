@@ -35,7 +35,21 @@ test('le dernier jour compte en entier, à l’heure de Paris', () => {
 test('offre réservée à une autre ville : cachée', () => assert.equal(statut({ zone: 'ailleurs' }), 'cachee'));
 test('ville incertaine : à vérifier', () => assert.equal(statut({ zone: 'inconnue' }), 'a_verifier'));
 test('zone absente : à vérifier', () => assert.equal(statut({ zone: undefined }), 'a_verifier'));
-test('pas encore commencée : cachée', () => assert.equal(statut({ debut: '2026-12-24' }), 'cachee'));
+test('pas encore commencée : à venir, avec le bon délai à l’heure de Paris', () => {
+  const o = { debut: '2026-12-24' };
+  assert.deepEqual(classer(offre(o), midi), { statut: 'a_venir', raison: '', le: '2026-12-24', dans: 2 });
+  assert.equal(classer(offre(o), new Date('2026-12-23T00:01:00+01:00')).dans, 1);
+  assert.equal(statut(o, new Date('2026-12-24T00:01:00+01:00')), 'confirmee');
+  assert.equal(classer(offre({ ...o, zone: 'inconnue' }), midi).raison, 'pas sûr que ce soit valable à Toulouse');
+  assert.equal(statut({ debut: '2026-12-30' }), 'cachee'); // finie avant de commencer
+});
+
+test('à venir : début et jour de la semaine combinés, jamais après la fin', () => {
+  const lundi = { jours: [1], fin: '2027-01-31' };
+  assert.equal(classer(offre(lundi), midi).le, '2026-12-28');
+  assert.equal(classer(offre({ ...lundi, debut: '2026-12-29' }), midi).le, '2027-01-04');
+  assert.equal(statut({ ...lundi, fin: '2026-12-27' }), 'cachee');
+});
 test('sans lien https : cachée', () => {
   assert.equal(statut({ source: { url: 'javascript:alert(1)' } }), 'cachee');
   assert.equal(statut({ source: undefined }), 'cachee');
@@ -45,7 +59,7 @@ test('offre du mardi : visible le mardi seulement, à l’heure de Paris', () =>
   const mardi = { jours: [2] };
   assert.equal(statut(mardi, new Date('2026-12-22T00:01:00+01:00')), 'confirmee');
   assert.equal(statut(mardi, new Date('2026-12-22T23:59:00+01:00')), 'confirmee');
-  assert.equal(statut(mardi, new Date('2026-12-23T00:01:00+01:00')), 'cachee');
+  assert.equal(statut(mardi, new Date('2026-12-23T00:01:00+01:00')), 'cachee'); // finie le 25, avant le mardi suivant
   assert.equal(statut({ jours: [7], fin: '2026-12-31' }, new Date('2026-12-27T12:00:00+01:00')), 'confirmee');
   assert.equal(statut({ jours: ['mardi'] }), 'a_verifier');
   assert.equal(statut({ jours: 'mardi' }), 'a_verifier');
@@ -74,9 +88,11 @@ test('sans date de fin mais vue ce matin sur la page officielle : confirmée', (
 test('offresAutour : une offre de chaîne prend son resto le plus proche', () => {
   const proches = [{ id: 'a', km: 1 }, { id: 'b', km: 3 }];
   const r = offresAutour([offre({ id: '1', restoIds: ['b'] }), offre({ id: '2', restoIds: ['b', 'a'] }),
-    offre({ id: '3', restoIds: ['z'] }), offre({ id: '4', zone: 'inconnue' })], proches, midi);
+    offre({ id: '3', restoIds: ['z'] }), offre({ id: '4', zone: 'inconnue' }),
+    offre({ id: '5', debut: '2026-12-25' }), offre({ id: '6', debut: '2026-12-23', restoIds: ['b'] })], proches, midi);
   assert.deepEqual(r.confirmees.map((x) => [x.id, x.resto.id]), [['2', 'a'], ['1', 'b']]);
   assert.deepEqual(r.aVerifier.map((x) => x.id), ['4']);
+  assert.deepEqual(r.aVenir.map((x) => x.id), ['6', '5']); // la plus proche dans le temps d'abord
 });
 
 test('recherche de lieu : sans accents, tirets ni majuscules, début du nom d’abord', () => {

@@ -4,7 +4,7 @@ const $ = (id) => document.getElementById(id);
 const TOULOUSE = { nom: 'Toulouse', lat: 43.6045, lon: 1.444 };
 const TYPES = { tout: 'Tout', burger: 'Burger', kebab: 'Kebab', tacos: 'Tacos', pizza: 'Pizza', crousty: 'Crousty', autres: 'Autres' };
 const VIGNETTES = { tout: 'autres-1', burger: 'burger-1', kebab: 'kebab-1', tacos: 'tacos-3', pizza: 'pizza-3', crousty: 'crousty-1', autres: 'autres-3' };
-const ONGLETS = ['offres', 'averifier', 'restos'];
+const ONGLETS = ['offres', 'avenir', 'averifier', 'restos'];
 
 // --- État, retenu sur le téléphone ---
 const etat = { lieu: TOULOUSE, gps: true, rayon: 10, type: 'tout' };
@@ -65,9 +65,10 @@ function illus(r, dossier = 'photos', cle = r.id) {
 const mini = (r) => illus(r, 'photos/mini');
 const SEMAINE = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
 const quand = (o) => [
+  o.le && `${o.dans === 1 ? 'Demain' : `Dans ${o.dans} jours`}, ${date(o.le)}`,
   !o.raison && o.jours && `Le ${o.jours.map((n) => SEMAINE[n - 1]).join(', ')} seulement`,
   o.raison ? (o.datePost ? `Posté le ${date(o.datePost)}` : 'Date du post inconnue')
-    : o.fin ? `Jusqu’au ${date(o.fin)}` : `Vérifiée le ${date(o.verifieeLe)}`,
+    : o.fin ? `Jusqu’au ${date(o.fin)}` : !o.le && `Vérifiée le ${date(o.verifieeLe)}`,
 ].filter(Boolean).join(' · ');
 
 const photo = (o, r) => html`<img src="${lienSur(o.photo) ?? illus(r, 'photos', o.id)}" data-secours="${illus(r, 'photos', o.id)}" alt="" loading="lazy">`;
@@ -98,7 +99,7 @@ const carteOffre = (o) => html`
 // Dans la fiche du resto, la photo est déjà en haut : une ligne suffit.
 const ligneOffre = (o) => html`
   <button type="button" class="rang promo-rang" data-ouvrir="offre/${o.id}">
-    <span><strong>${o.titre}</strong><small>${o.raison ? `À vérifier : ${o.raison}` : quand(o)}</small></span>${prix(o)}${fleche}
+    <span><strong>${o.titre}</strong><small>${[(o.le || !o.raison) && quand(o), o.raison && `À vérifier : ${o.raison}`].filter(Boolean).join(' · ')}</small></span>${prix(o)}${fleche}
   </button>`;
 
 const carteResto = (r, nb) => html`
@@ -136,16 +137,18 @@ function afficher() {
   $('alerte').hidden = !alerte;
 
   const restos = autour(donnees.restos, etat.lieu, etat.rayon, etat.type);
-  const { confirmees, aVerifier } = offresAutour(donnees.offres, restos, new Date());
-  const [bo, bv] = $('onglets').querySelectorAll('b');
-  bo.textContent = confirmees.length || '';
-  bv.textContent = aVerifier.length || '';
+  const { confirmees, aVerifier, aVenir } = offresAutour(donnees.offres, restos, new Date());
+  for (const [nom, offres] of Object.entries({ offres: confirmees, avenir: aVenir, averifier: aVerifier })) {
+    $('onglets').querySelector(`[data-onglet="${nom}"] b`).textContent = offres.length || '';
+  }
 
   let contenu;
   if (ongletActif === 'restos') {
     contenu = restos.length
       ? html`<h1>${restos.length} resto${restos.length > 1 && 's'} à moins de ${etat.rayon} km</h1>${restos.map((r) => carteResto(r, confirmees.filter((o) => o.restoIds.includes(r.id)).length))}`
       : vide('Aucun resto par ici', 'Essaie plus loin ou un autre type.');
+  } else if (ongletActif === 'avenir') {
+    contenu = aVenir.length ? html`<h1>Les offres à venir</h1>${aVenir.map(carteOffre)}` : vide('Rien de prévu par ici', 'Les offres qui commencent dans les prochains jours s’afficheront ici.');
   } else if (ongletActif === 'averifier') {
     contenu = aVerifier.length ? html`<h1>À confirmer avant d’y aller</h1>${aVerifier.map(carteOffre)}` : vide('Rien à vérifier', 'Toutes les offres trouvées par ici sont confirmées.');
   } else {
@@ -184,13 +187,14 @@ function ficheOffre(o) {
 }
 
 function ficheResto(r) {
-  const { confirmees, aVerifier } = offresAutour(donnees.offres, [r], new Date());
+  const { confirmees, aVerifier, aVenir } = offresAutour(donnees.offres, [r], new Date());
   const carte = donnees.cartes[r.id];
   const page = lienSur(carte?.source ?? r.site);
   return html`<div class="corps">${retour}
     <div class="photo">${photo({}, r)}${mention({})}</div>
     <div class="bloc"><h1>${r.nom}</h1><p class="infos">${genres(r)} · ${distance(r.km)}</p></div>
     ${confirmees.length > 0 && html`<div class="bloc"><h2>En promo</h2>${confirmees.map(ligneOffre)}</div>`}
+    ${aVenir.length > 0 && html`<div class="bloc"><h2>À venir</h2>${aVenir.map(ligneOffre)}</div>`}
     ${aVerifier.length > 0 && html`<div class="bloc"><h2>À vérifier</h2>${aVerifier.map(ligneOffre)}</div>`}
     ${carte && html`<div class="bloc"><h2>La carte</h2>
       ${carte.sections.map((s) => html`<h3>${s.nom}</h3><ul>${s.plats.map((p) => html`
@@ -217,7 +221,7 @@ function contenuFiche() {
     const o = donnees.offres.find((x) => x.id === id);
     const etatOffre = o && classer(o, new Date());
     const resto = o && donnees.restos.filter((r) => o.restoIds.includes(r.id)).map(avecKm).sort((a, b) => a.km - b.km)[0];
-    if (resto && etatOffre.statut !== 'cachee') return ficheOffre({ ...o, resto, raison: etatOffre.raison });
+    if (resto && etatOffre.statut !== 'cachee') return ficheOffre({ ...o, resto, ...etatOffre });
   }
   return html`<div class="corps">${retour}<div class="vide" style="padding-top:120px"><h2>Cette page n’existe plus</h2><p>L’offre est sûrement terminée.</p><button type="button" class="principal" data-retour>Revenir aux offres</button></div></div>`;
 }
