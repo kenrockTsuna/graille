@@ -105,7 +105,7 @@ const ligneOffre = (o) => html`
 const carteResto = (r, nb) => html`
   <button type="button" class="resto" data-ouvrir="resto/${r.id}">
     <img src="${mini(r)}" alt="" loading="lazy">
-    <span><strong>${r.nom}</strong><small>${genres(r)} · ${distance(r.km)}</small>${nb > 0 && html`<small class="avec">${nb} offre${nb > 1 && 's'} en ce moment</small>`}</span>
+    <span><strong>${r.nom}</strong><small>${genres(r)} · ${distance(r.km)}</small>${/\d/.test(r.adresse) && html`<small>${r.adresse}</small>`}${nb > 0 && html`<small class="avec">${nb} offre${nb > 1 && 's'} en ce moment</small>`}</span>
   </button>`;
 
 const vide = (titre, texte) => html`<div class="vide"><h2>${titre}</h2><p>${texte}</p><button type="button" class="principal" data-lieu>Changer de lieu ou de distance</button></div>`;
@@ -144,9 +144,10 @@ function afficher() {
 
   let contenu;
   if (ongletActif === 'restos') {
+    const champ = html`<button type="button" class="champ" data-lieu="adresse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></svg>Taper une adresse, une ville, un quartier</button>`;
     contenu = restos.length
-      ? html`<h1>${restos.length} resto${restos.length > 1 && 's'} à moins de ${etat.rayon} km</h1>${restos.map((r) => carteResto(r, confirmees.filter((o) => o.restoIds.includes(r.id)).length))}`
-      : vide('Aucun resto par ici', 'Essaie plus loin ou un autre type.');
+      ? html`${champ}<h1>${restos.length} resto${restos.length > 1 && 's'} à moins de ${etat.rayon} km</h1><p class="sous-titre">Avec ou sans offre, du plus proche au plus loin.</p>${restos.map((r) => carteResto(r, confirmees.filter((o) => o.restoIds.includes(r.id)).length))}`
+      : html`${champ}${vide('Aucun resto par ici', 'Essaie plus loin ou un autre type.')}`;
   } else if (ongletActif === 'avenir') {
     contenu = aVenir.length ? html`<h1>Les offres à venir</h1>${aVenir.map(carteOffre)}` : vide('Rien de prévu par ici', 'Les offres qui commencent dans les prochains jours s’afficheront ici.');
   } else if (ongletActif === 'averifier') {
@@ -266,7 +267,7 @@ document.addEventListener('click', ({ target }) => {
   if (b.dataset.ouvrir) ouvrir(b.dataset.ouvrir);
   else if ('retour' in b.dataset) revenir();
   else if ('recharger' in b.dataset) charger();
-  else if ('lieu' in b.dataset || b.id === 'lieu') ouvrirChoix();
+  else if ('lieu' in b.dataset || b.id === 'lieu') ouvrirChoix(b.dataset.lieu === 'adresse');
   else if (b.dataset.type) { changer({ type: b.dataset.type }); scrollTo(0, 0); }
   else if (b.dataset.onglet) {
     history.replaceState(null, '', `#${b.dataset.onglet}`);
@@ -276,25 +277,58 @@ document.addEventListener('click', ({ target }) => {
 });
 
 // --- Choix du lieu ---
-function ouvrirChoix() {
+function ouvrirChoix(clavier) {
+  trouves = [];
   $('recherche').value = '';
   $('resultats').innerHTML = '';
   $('rayon').value = etat.rayon;
   $('rayon-valeur').textContent = `${etat.rayon} km`;
   $('choix').showModal();
+  if (clavier) $('recherche').focus();
 }
 $('choix-fermer').onclick = () => $('choix').close();
 $('choix').onclick = (e) => { if (e.target === $('choix')) $('choix').close(); };
 $('rayon').oninput = () => { $('rayon-valeur').textContent = `${$('rayon').value} km`; };
 $('rayon').onchange = () => changer({ rayon: Number($('rayon').value) });
 
+// Adresses : service public gratuit de l'IGN. Sans résultat dans le coin, on suppose Toulouse même.
+async function chercherAdresses(texte) {
+  for (const q of [texte, `${texte} Toulouse`]) {
+    const r = await fetch(`https://data.geopf.fr/geocodage/search?${new URLSearchParams({ q, limit: 20, autocomplete: 1, lat: TOULOUSE.lat, lon: TOULOUSE.lon })}`);
+    if (!r.ok) throw new Error(`adresses : ${r.status}`);
+    const ici = (await r.json()).features
+      .map(({ geometry: { coordinates: [lon, lat] }, properties: p }) => ({ nom: p.name, genre: p.city, lat, lon }))
+      .filter((a) => distanceKm(a, TOULOUSE) < 35);
+    if (ici.length) return ici.slice(0, 5);
+  }
+  return [];
+}
+
 let trouves = [];
+let minuterie;
+function montrerResultats(message) {
+  $('resultats').innerHTML = html`${trouves.map((l, i) => html`<li><button type="button" data-resultat="${i}">${l.nom}<small>${l.genre}</small></button></li>`)}${message && html`<li><p>${message}</p></li>`}`;
+}
 $('recherche').oninput = () => {
+  clearTimeout(minuterie);
   const texte = $('recherche').value.trim();
-  trouves = texte && donnees ? chercherLieux(donnees.lieux, texte).slice(0, 6) : [];
-  $('resultats').innerHTML = texte && !trouves.length
-    ? html`<li><p>Aucun lieu trouvé autour de Toulouse.</p></li>`
-    : html`${trouves.map((l, i) => html`<li><button type="button" data-resultat="${i}">${l.nom}<small>${l.genre}</small></button></li>`)}`;
+  const lieux = texte && donnees ? chercherLieux(donnees.lieux, texte).slice(0, 6) : [];
+  trouves = lieux;
+  if (texte.length < 4) return montrerResultats();
+  montrerResultats('Recherche des adresses…');
+  minuterie = setTimeout(async () => {
+    let message;
+    let adresses = [];
+    try {
+      adresses = await chercherAdresses(texte);
+      if (!lieux.length && !adresses.length) message = 'Aucun lieu trouvé autour de Toulouse.';
+    } catch {
+      message = 'Recherche d’adresse indisponible. Vérifie ta connexion.';
+    }
+    if ($('recherche').value.trim() !== texte) return; // la saisie a changé entre-temps
+    trouves = [...lieux, ...adresses];
+    montrerResultats(message);
+  }, 300);
 };
 function choisir(l) {
   messageGps = '';

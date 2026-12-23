@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T21:36:00+01:00",
+ "maj": "2026-12-23T02:21:43+01:00",
  "restos": [
   {
    "id": "dominos-31300",
@@ -11,9 +11,240 @@
    "lon": 1.41836,
    "adresse": "80 avenue de Grande-Bretagne, Toulouse",
    "site": "https://www.dominos.fr/magasin/toulouse-grande-bretagne_31300"
+  },
+  {
+   "id": "krousty-shake",
+   "nom": "Krousty Shake",
+   "types": [
+    "crousty"
+   ],
+   "lat": 43.61053,
+   "lon": 1.33011,
+   "adresse": "6 place du Languedoc, Colomiers"
+  },
+  {
+   "id": "crazy-toasty",
+   "nom": "Crazy Toasty",
+   "types": [
+    "crousty",
+    "pizza"
+   ],
+   "lat": 43.603746,
+   "lon": 1.44809,
+   "adresse": "2 rue Paul Mériel, Toulouse"
+  },
+  {
+   "id": "smaky-smash",
+   "nom": "Smaky Smash",
+   "types": [
+    "burger"
+   ],
+   "lat": 43.61167,
+   "lon": 1.33947,
+   "adresse": "99 rue Gilet, Colomiers"
+  },
+  {
+   "id": "crousty-bao-pargaminieres",
+   "nom": "Crousty Bao",
+   "types": [
+    "crousty"
+   ],
+   "lat": 43.604437,
+   "lon": 1.439371,
+   "adresse": "61 rue Pargaminières, Toulouse"
   }
  ],
  "offres": [
+  {
+   "id": "crousty-game-dealbox",
+   "restoIds": [
+    "n2444345758"
+   ],
+   "zone": "toulouse",
+   "titre": "Dealbox, de 14 h à 18 h seulement",
+   "prixAvant": 10,
+   "prixApres": 5,
+   "achete": "1 Dealbox",
+   "obtient": "1 crousty original, 3 wings, des potatoes et 2 sauces",
+   "conditions": "Mercredi 23 décembre, de 14 h à 18 h uniquement. Toulouse est dans la liste des 22 villes participantes. Restaurant au 17 rue du Taur.",
+   "debut": "2026-12-23",
+   "fin": "2026-12-23",
+   "datePost": "2026-12-20",
+   "source": {
+    "url": "https://www.tiktok.com/@croustygame/video/7721339350365064481"
+   }
+  },
+  {
+   "id": "krousty-shake-happy-hour",
+   "restoIds": [
+    "krousty-shake"
+   ],
+   "zone": "toulouse",
+   "titre": "Happy hour : 1 dessert offert",
+   "accroche": "1 dessert offert",
+   "achete": "1 Krousty XL",
+   "obtient": "Au choix : 1 bubble tea, 1 tiramisu ou 1 Pasta Nut (crêpes en tagliatelles, Nutella et spéculoos)",
+   "conditions": "Du lundi au jeudi, de 14 h à 18 h, pendant les vacances de Noël.",
+   "jours": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fin": "2027-01-03",
+   "datePost": "2026-12-20",
+   "source": {
+    "url": "https://www.tiktok.com/@kroustyshake/video/7721379933590785313"
+   }
+  },
+  {
+   "id": "crazy-toasty-pizza",
+   "restoIds": [
+    "crazy-toasty"
+   ],
+   "zone": "toulouse",
+   "titre": "1 pizza achetée = 1 pizza offerte",
+   "accroche": "1 achetée = 1 offerte",
+   "achete": "1 pizza",
+   "obtient": "1 deuxième pizza offerte",
+   "conditions": "La vidéo ne donne ni date de fin ni autre condition.",
+   "fin": null,
+   "datePost": "2026-12-18",
+   "source": {
+    "url": "https://www.tiktok.com/@crazytoasty31/video/7720712981520174375"
+   }
+  },
+  {
+   "id": "coyote-mardi",
+   "restoIds": [
+    "n2464788537"
+   ],
+   "zone": "toulouse",
+   "titre": "Burger fait maison",
+   "prixApres": 5,
+   "achete": "1 burger",
+   "obtient": "Le burger à 5 €",
+   "conditions": "Tous les mardis, au 3 place du Peyrou. La vidéo ne précise pas quels burgers.",
+   "jours": [
+    2
+   ],
+   "fin": null,
+   "datePost": "2026-12-21",
+   "source": {
+    "url": "https://www.tiktok.com/@coyote.burger.toulouse/video/7721820277503544615"
+   }
+  },
+  {
+   "id": "coyote-menu",
+   "restoIds": [
+    "n2464788537"
+   ],
+   "zone": "toulouse",
+   "titre": "1 menu acheté = 1 burger offert",
+   "accroche": "1 burger offert",
+   "achete": "1 menu « incontournable »",
+   "obtient": "1 burger « incontournable » en plus",
+   "conditions": "Offre de fin d’année : il faut montrer leur vidéo TikTok sur place, au 3 place du Peyrou.",
+   "fin": null,
+   "datePost": "2026-12-06",
+   "source": {
+    "url": "https://www.tiktok.com/@coyote.burger.toulouse/video/7716246013526215969"
+   }
+  },
+  {
+   "id": "smaky-smash-box",
+   "restoIds": [
+    "smaky-smash"
+   ],
+   "zone": "toulouse",
+   "titre": "2 smash burgers + frites + boisson",
+   "prixApres": 10,
+   "achete": "La box",
+   "obtient": "2 smash burgers, des frites et une boisson",
+   "conditions": "Aucune condition annoncée. Ouvert de 11 h 30 à 13 h 30 et de 19 h à 1 h 30, d’après leur profil.",
+   "fin": null,
+   "datePost": "2026-12-19",
+   "source": {
+    "url": "https://www.tiktok.com/@smakysmash/video/7721086669713132839"
+   }
+  },
+  {
+   "id": "valentino-happy-hour",
+   "restoIds": [
+    "n5341573436"
+   ],
+   "zone": "toulouse",
+   "titre": "Toutes les pizzas au même prix dès 22 h",
+   "prixApres": 10,
+   "achete": "1 pizza au choix",
+   "obtient": "La pizza à 10 €",
+   "conditions": "Dès 22 h en semaine, jusqu’à la fermeture à 1 h. Fermé le lundi.",
+   "jours": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "fin": null,
+   "datePost": "2026-12-06",
+   "source": {
+    "url": "https://www.tiktok.com/@valentinoz.pizza/video/7716268848529394983"
+   }
+  },
+  {
+   "id": "izmir-tonton",
+   "restoIds": [
+    "n6578303547"
+   ],
+   "zone": "toulouse",
+   "titre": "Frites offertes avec le mot « Tonton »",
+   "accroche": "Frites offertes",
+   "achete": "1 menu",
+   "obtient": "1 barquette de frites",
+   "conditions": "Dis « Tonton » en caisse. Au 25 rue Roger Carpentier, à Blagnac.",
+   "fin": null,
+   "datePost": "2026-12-22",
+   "source": {
+    "url": "https://www.tiktok.com/@izmirfoodsblagnac/video/7721910869772324118"
+   }
+  },
+  {
+   "id": "krousty-shake-lundi",
+   "restoIds": [
+    "krousty-shake"
+   ],
+   "zone": "toulouse",
+   "titre": "Box Monday",
+   "prixApres": 10,
+   "achete": "La box",
+   "obtient": "1 riz crousty au choix, 3 crevettes croustillantes, 4 nems et 1 sauce",
+   "conditions": "Annoncée pour le lundi 7 décembre « à partir de demain » : appelle pour savoir si elle a encore lieu le lundi.",
+   "jours": [
+    1
+   ],
+   "fin": null,
+   "datePost": "2026-12-06",
+   "source": {
+    "url": "https://www.tiktok.com/@kroustyshake/video/7716166524125334823"
+   }
+  },
+  {
+   "id": "crousty-bao-ouverture",
+   "restoIds": [
+    "crousty-bao-pargaminieres"
+   ],
+   "zone": "toulouse",
+   "titre": "Riz crousty M + boisson",
+   "prixApres": 6.5,
+   "achete": "1 riz crousty taille M et 1 boisson",
+   "obtient": "Le tout à 6,50 €, ou 9 € en taille L",
+   "conditions": "Offre d’ouverture du restaurant de la rue Pargaminières, annoncée fin novembre.",
+   "fin": null,
+   "datePost": "2026-11-29",
+   "source": {
+    "url": "https://www.tiktok.com/@crousty_bao/video/7713608376827104551"
+   }
+  },
   {
    "id": "kfc-mardi",
    "restoIds": [
@@ -173,11 +404,11 @@
    "prixApres": 9.9,
    "achete": "1 menu burger de la sélection",
    "obtient": "Le menu à 9,90 €",
-   "conditions": "Annoncé sur leur TikTok fin novembre. Leur site affiche encore des menus à 9,90 €, mais avec des dates de juin : demande avant de commander.",
+   "conditions": "Bœuf ou poulet. Vu dans une vidéo du 18 décembre, sans date de fin.",
    "fin": null,
-   "datePost": "2026-11-27",
+   "datePost": "2026-12-18",
    "source": {
-    "url": "https://www.tiktok.com/@blackandwhiteburger.31/video/7712805544834223393"
+    "url": "https://www.tiktok.com/@lemasque31100/video/7720653250327809319"
    }
   },
   {

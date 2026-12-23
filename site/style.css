@@ -68,6 +68,9 @@ header { position: sticky; top: 0; z-index: 2; background: var(--page); padding-
 .doute { grid-column: 1 / -1; font-weight: 500; }
 
 /* Restos */
+.champ { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 50px; margin-bottom: 20px; padding: 0 14px; border-radius: 10px; background: var(--surface); color: var(--gris); }
+.champ svg { width: 20px; height: 20px; }
+#liste > .sous-titre { margin: -10px 0 8px; color: var(--gris); }
 .resto {
   display: flex; align-items: center; gap: 14px; width: 100%; min-height: 92px; padding: 10px 0;
   border-bottom: 1px solid var(--trait); content-visibility: auto; contain-intrinsic-size: auto 92px;
