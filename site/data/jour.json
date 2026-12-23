@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T02:21:43+01:00",
+ "maj": "2026-12-23T21:13:13+01:00",
  "restos": [
   {
    "id": "dominos-31300",
@@ -52,28 +52,71 @@
    "lat": 43.604437,
    "lon": 1.439371,
    "adresse": "61 rue Pargaminières, Toulouse"
+  },
+  {
+   "id": "boum-bagatelle",
+   "nom": "Boum Burger Bagatelle",
+   "types": [
+    "burger"
+   ],
+   "lat": 43.582775,
+   "lon": 1.414651,
+   "adresse": "168 rue Henri Desbals, Toulouse"
+  },
+  {
+   "id": "boum-saveurs",
+   "nom": "Boum Saveurs",
+   "types": [
+    "pizza",
+    "burger"
+   ],
+   "lat": 43.584868,
+   "lon": 1.415964,
+   "adresse": "191 rue Henri Desbals, Toulouse"
+  },
+  {
+   "id": "makan-food",
+   "nom": "Makan Food",
+   "types": [
+    "crousty",
+    "autres"
+   ],
+   "lat": 43.620942,
+   "lon": 1.431083,
+   "adresse": "45 rue Alfred de Musset, Toulouse"
+  },
+  {
+   "id": "pizza-moon-fenouillet",
+   "nom": "Pizza Moon (distributeur)",
+   "types": [
+    "pizza"
+   ],
+   "lat": 43.677075,
+   "lon": 1.408823,
+   "adresse": "81 route de Paris, Fenouillet"
+  },
+  {
+   "id": "black-pearl",
+   "nom": "Black Pearl",
+   "types": [
+    "burger"
+   ],
+   "lat": 43.603617,
+   "lon": 1.448131,
+   "adresse": "2 rue Paul Mériel, Toulouse"
+  },
+  {
+   "id": "the-911-toulouse",
+   "nom": "The 911",
+   "types": [
+    "burger"
+   ],
+   "lat": 43.590929,
+   "lon": 1.443266,
+   "adresse": "9 rue Mespoul, Toulouse"
   }
  ],
  "offres": [
-  {
-   "id": "crousty-game-dealbox",
-   "restoIds": [
-    "n2444345758"
-   ],
-   "zone": "toulouse",
-   "titre": "Dealbox, de 14 h à 18 h seulement",
-   "prixAvant": 10,
-   "prixApres": 5,
-   "achete": "1 Dealbox",
-   "obtient": "1 crousty original, 3 wings, des potatoes et 2 sauces",
-   "conditions": "Mercredi 23 décembre, de 14 h à 18 h uniquement. Toulouse est dans la liste des 22 villes participantes. Restaurant au 17 rue du Taur.",
-   "debut": "2026-12-23",
-   "fin": "2026-12-23",
-   "datePost": "2026-12-20",
-   "source": {
-    "url": "https://www.tiktok.com/@croustygame/video/7721339350365064481"
-   }
-  },
   {
    "id": "krousty-shake-happy-hour",
    "restoIds": [
@@ -144,11 +187,11 @@
    "accroche": "1 burger offert",
    "achete": "1 menu « incontournable »",
    "obtient": "1 burger « incontournable » en plus",
-   "conditions": "Offre de fin d’année : il faut montrer leur vidéo TikTok sur place, au 3 place du Peyrou.",
+   "conditions": "Offre de fin d’année, au 3 place du Peyrou. Une vidéo du 6 décembre demandait de la montrer sur place : garde leur TikTok sous la main.",
    "fin": null,
-   "datePost": "2026-12-06",
+   "datePost": "2026-12-21",
    "source": {
-    "url": "https://www.tiktok.com/@coyote.burger.toulouse/video/7716246013526215969"
+    "url": "https://www.tiktok.com/@coyote.burger.toulouse/video/7721818575685684519"
    }
   },
   {
@@ -271,7 +314,7 @@
     2
    ],
    "fin": null,
-   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -301,7 +344,7 @@
    "conditions": "Il faut avoir reçu le coupon du Colonel Club, le programme de fidélité KFC. Un coupon par jour et par membre. Pas en livraison.",
    "debut": "2026-12-16",
    "fin": "2026-12-23",
-   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -330,7 +373,7 @@
    "obtient": "Au choix : Double Tenders BBQ, Crispy Deal Tenders ou Fish, 5 onion rings, 2 Tenders + 1 sauce, 3 Hot Wings ou 1 sundae",
    "conditions": "Réservé aux étudiants, dans les restaurants participants (aucun KFC de Toulouse ou alentours dans la liste des exclus). Pas en livraison ni en click & collect. Non cumulable.",
    "fin": null,
-   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -352,7 +395,7 @@
     1
    ],
    "fin": null,
-   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
    "source": {
     "url": "https://commandes-bnwburger-toulouse.com/order/",
     "officielle": true
@@ -370,7 +413,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -388,7 +431,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-22T21:36:00+01:00",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-grande-bretagne_31300",
     "officielle": true
@@ -414,16 +457,15 @@
   {
    "id": "boum-lundi",
    "restoIds": [
-    "w74687870",
-    "w75006710",
-    "w74694495"
+    "boum-bagatelle",
+    "w75006710"
    ],
    "zone": "toulouse",
    "titre": "3 longs burgers + frites + 2 Pepsi",
    "prixApres": 9.9,
    "achete": "La box du lundi",
    "obtient": "3 longs burgers, 1 frites, 1 sauce et 2 canettes de Pepsi",
-   "conditions": "À Bagatelle, Colomiers et Vauquelin. Annoncée pour le lundi 21 décembre : appelle pour savoir si elle revient ce lundi.",
+   "conditions": "À Bagatelle et Colomiers. Annoncée pour le lundi 21 décembre : appelle pour savoir si elle revient ce lundi.",
    "jours": [
     1
    ],
@@ -431,6 +473,362 @@
    "datePost": "2026-12-20",
    "source": {
     "url": "https://www.instagram.com/monboum__/reel/DhLgfhOo63v/"
+   }
+  },
+  {
+   "id": "boum-mardi",
+   "restoIds": [
+    "w74687870",
+    "n2724392237"
+   ],
+   "zone": "toulouse",
+   "titre": "3 longs burgers + frites + 2 Pepsi",
+   "prixApres": 9.9,
+   "achete": "La box du mardi",
+   "obtient": "3 longs burgers (poulet, poisson, cordon bleu), 1 frites, 1 sauce et 2 mini canettes de Pepsi",
+   "conditions": "Aux Pradettes (220 route de Saint-Simon) et à Aucamville (327 avenue des États-Unis). Annoncée pour les mardis 15 et 22 décembre : appelle pour savoir si elle revient ce mardi.",
+   "jours": [
+    2
+   ],
+   "fin": null,
+   "datePost": "2026-12-21",
+   "source": {
+    "url": "https://www.tiktok.com/@boumchickentoulouse/video/7721816771300166951"
+   }
+  },
+  {
+   "id": "boum-saveurs-pizza",
+   "restoIds": [
+    "boum-saveurs"
+   ],
+   "zone": "toulouse",
+   "titre": "1 pizza senior achetée = 1 pizza offerte",
+   "accroche": "1 achetée = 1 offerte",
+   "achete": "1 pizza taille senior",
+   "obtient": "1 deuxième pizza senior offerte",
+   "conditions": "La moins chère des deux est offerte. Chez Boum Saveurs, 191 rue Henri Desbals (Mermoz).",
+   "fin": null,
+   "datePost": "2026-12-04",
+   "source": {
+    "url": "https://www.tiktok.com/@boumchickentoulouse/video/7715539234953694497"
+   }
+  },
+  {
+   "id": "boum-saveurs-smash",
+   "restoIds": [
+    "boum-saveurs"
+   ],
+   "zone": "toulouse",
+   "titre": "1 smash chicken en plus de ton menu",
+   "prixApres": 3,
+   "achete": "1 menu smash",
+   "obtient": "1 burger smash chicken pour 3 € de plus",
+   "conditions": "Seulement avec un menu smash. Chez Boum Saveurs, 191 rue Henri Desbals (Mermoz).",
+   "fin": null,
+   "datePost": "2026-11-30",
+   "source": {
+    "url": "https://www.tiktok.com/@boumchickentoulouse/video/7714021156810018087"
+   }
+  },
+  {
+   "id": "makan-box",
+   "restoIds": [
+    "makan-food"
+   ],
+   "zone": "toulouse",
+   "titre": "Box crousty ou Leleh Shake",
+   "prixApres": 10,
+   "achete": "1 box crousty ou 1 box Leleh Shake",
+   "obtient": "La box avec 2 fritures et 1 boisson",
+   "conditions": "Le lundi et le mardi, midi et soir. Au 45 rue Alfred de Musset (Minimes), surtout à emporter ou en livraison.",
+   "jours": [
+    1,
+    2
+   ],
+   "fin": null,
+   "datePost": "2026-12-07",
+   "source": {
+    "url": "https://www.tiktok.com/@makanfoodtoulouse_/video/7716501553145711911"
+   }
+  },
+  {
+   "id": "makan-leleh",
+   "restoIds": [
+    "makan-food"
+   ],
+   "zone": "toulouse",
+   "titre": "Leleh Shake, le midi seulement",
+   "prixAvant": 7.9,
+   "prixApres": 5,
+   "achete": "1 Leleh Shake",
+   "obtient": "Le Leleh Shake à 5 € au lieu de 7,90 € le soir",
+   "conditions": "Le midi, du lundi au jeudi. Prix donnés dans la vidéo de quelqu’un qui a testé, pas par le restaurant. Au 45 rue Alfred de Musset (Minimes).",
+   "jours": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "fin": null,
+   "datePost": "2026-12-15",
+   "source": {
+    "url": "https://www.tiktok.com/@userness_prv/video/7719468719260437793"
+   }
+  },
+  {
+   "id": "pizza-moon-4e",
+   "restoIds": [
+    "pizza-moon-fenouillet"
+   ],
+   "zone": "toulouse",
+   "titre": "3 pizzas achetées = la 4e offerte",
+   "accroche": "La 4e offerte",
+   "achete": "3 pizzas",
+   "obtient": "1 quatrième pizza offerte",
+   "conditions": "Choisis 4 pizzas dans la même commande. C’est un distributeur automatique, ouvert 24 h/24 et 7 j/7.",
+   "fin": null,
+   "datePost": "2026-12-20",
+   "source": {
+    "url": "https://www.tiktok.com/@pizzamoon_distributeurs/video/7721434275471559975"
+   }
+  },
+  {
+   "id": "crazy-toasty-panuzzo",
+   "restoIds": [
+    "crazy-toasty"
+   ],
+   "zone": "toulouse",
+   "titre": "Panuzzo XXL",
+   "prixApres": 10,
+   "achete": "1 panuzzo XXL",
+   "obtient": "Le panuzzo (sandwich en pâte à pizza) à 10 €",
+   "conditions": "La vidéo ne donne ni date de fin ni autre condition.",
+   "fin": null,
+   "datePost": "2026-12-22",
+   "source": {
+    "url": "https://www.tiktok.com/@crazytoasty31/video/7722166164599622945"
+   }
+  },
+  {
+   "id": "crazy-toasty-box",
+   "restoIds": [
+    "crazy-toasty"
+   ],
+   "zone": "toulouse",
+   "titre": "Riz crousty + 2 tenders + boisson",
+   "prixApres": 10,
+   "achete": "La box",
+   "obtient": "1 riz crousty, 2 tenders et 1 boisson",
+   "conditions": "La vidéo ne donne ni date de fin ni autre condition.",
+   "fin": null,
+   "datePost": "2026-12-09",
+   "source": {
+    "url": "https://www.tiktok.com/@crazytoasty31/video/7717347317879246113"
+   }
+  },
+  {
+   "id": "black-pearl-box",
+   "restoIds": [
+    "black-pearl"
+   ],
+   "zone": "toulouse",
+   "titre": "2 smash burgers + boisson",
+   "prixApres": 10,
+   "achete": "La box",
+   "obtient": "2 smash burgers et 1 boisson",
+   "conditions": "Vue dans une vidéo du 25 novembre, tournée au 2 rue Paul Mériel. Pas d’autre condition annoncée.",
+   "fin": null,
+   "datePost": "2026-11-25",
+   "source": {
+    "url": "https://www.tiktok.com/@black.pearl3134/video/7712207983194721575"
+   }
+  },
+  {
+   "id": "smaky-smash-midi",
+   "restoIds": [
+    "smaky-smash"
+   ],
+   "zone": "toulouse",
+   "titre": "Le midi : crousty + boisson + dessert",
+   "prixApres": 9.9,
+   "achete": "La formule du midi",
+   "obtient": "1 crousty, 1 boisson et 1 dessert",
+   "conditions": "Le midi seulement. Ouvert de 11 h 30 à 13 h 30 d’après leur profil.",
+   "fin": null,
+   "datePost": "2026-11-27",
+   "source": {
+    "url": "https://www.tiktok.com/@smakysmash/video/7712860275396873505"
+   }
+  },
+  {
+   "id": "crousty-game-dealbox-10",
+   "restoIds": [
+    "n2444345758"
+   ],
+   "zone": "toulouse",
+   "titre": "Deal Box",
+   "prixApres": 10,
+   "achete": "1 Deal Box",
+   "obtient": "1 crousty original, des wings, des potatoes et 2 sauces",
+   "conditions": "Annoncée dans tous les Crousty Game de France. À Toulouse : 17 rue du Taur.",
+   "fin": null,
+   "datePost": "2026-12-16",
+   "source": {
+    "url": "https://www.tiktok.com/@croustygame/video/7719917386098330919"
+   }
+  },
+  {
+   "id": "crousty-game-gamebox",
+   "restoIds": [
+    "n2444345758"
+   ],
+   "zone": "toulouse",
+   "titre": "Game Box",
+   "prixApres": 14.9,
+   "achete": "1 Game Box",
+   "obtient": "1 crousty au choix, 3 wings, 4 nuggets, 4 chili cheese, 7 bananes plantain, des oignons crispy et 3 sauces",
+   "conditions": "Au 17 rue du Taur. La vidéo ne donne pas de date de fin.",
+   "fin": null,
+   "datePost": "2026-12-18",
+   "source": {
+    "url": "https://www.tiktok.com/@croustygametoulouse/video/7720594653074001185"
+   }
+  },
+  {
+   "id": "the-911-box",
+   "restoIds": [
+    "the-911-toulouse"
+   ],
+   "zone": "toulouse",
+   "titre": "Box burger",
+   "prixApres": 11,
+   "achete": "1 box",
+   "obtient": "Dans la vidéo : 1 burger, des frites, un accompagnement et 1 boisson",
+   "conditions": "Au 9 rue Mespoul (métro Palais de Justice). Une autre box, avec un sandwich, est à 15 €.",
+   "fin": null,
+   "datePost": "2026-12-18",
+   "source": {
+    "url": "https://www.tiktok.com/@toufikinho/video/7720677816018259239"
+   }
+  },
+  {
+   "id": "coyote-etudiant",
+   "restoIds": [
+    "n2464788537"
+   ],
+   "zone": "toulouse",
+   "titre": "Étudiants : menu burger",
+   "prixAvant": 12.9,
+   "prixApres": 9.9,
+   "achete": "1 formule « incontournable »",
+   "obtient": "1 burger incontournable, des frites ou une salade et 1 soda",
+   "conditions": "Réservé aux étudiants, du lundi au vendredi, sauf jours fériés. Au 3 place du Peyrou.",
+   "jours": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fin": null,
+   "verifieeLe": "2026-12-23T21:10:00+01:00",
+   "source": {
+    "url": "https://www.coyoteburgers.fr/",
+    "officielle": true
+   }
+  },
+  {
+   "id": "bnw-premiere-commande",
+   "restoIds": [
+    "n5981059340"
+   ],
+   "zone": "toulouse",
+   "titre": "1 snack ou dessert offert à la 1re commande",
+   "accroche": "1 snack ou dessert offert",
+   "achete": "Au moins 15 € sur leur site de commande",
+   "obtient": "1 snack ou 1 dessert surprise",
+   "conditions": "Première commande seulement, avec le code KDOB&W.",
+   "fin": null,
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
+   "source": {
+    "url": "https://commandes-bnwburger-toulouse.com/order/",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-narbonne",
+   "restoIds": [
+    "n803343361"
+   ],
+   "zone": "toulouse",
+   "titre": "Pizza Large + accompagnement + boisson",
+   "prixApres": 20,
+   "achete": "1 pizza Large, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
+   "conditions": "Uniquement dans ce Domino's.",
+   "fin": "2028-01-01",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-narbonne_31400",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-bonnefoy",
+   "restoIds": [
+    "n7750252526"
+   ],
+   "zone": "toulouse",
+   "titre": "Pizza Large + accompagnement + boisson",
+   "prixApres": 20,
+   "achete": "1 pizza Large, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
+   "conditions": "Uniquement dans ce Domino's.",
+   "fin": "2028-01-01",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-bonnefoy_31500",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-lascrosses",
+   "restoIds": [
+    "n773935839"
+   ],
+   "zone": "toulouse",
+   "titre": "Pizza Large + accompagnement + boisson",
+   "prixApres": 20,
+   "achete": "1 pizza Large, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
+   "conditions": "Uniquement dans ce Domino's.",
+   "fin": "2028-01-01",
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-lascrosses_31000",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-2-medium",
+   "restoIds": [
+    "n6297653187",
+    "dominos-31300",
+    "n803343361",
+    "n7750252526",
+    "n773935839"
+   ],
+   "zone": "toulouse",
+   "titre": "2 pizzas Medium + accompagnement + boisson",
+   "prixApres": 25,
+   "achete": "2 pizzas Medium, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 25 € à emporter, ou 30 € en livraison",
+   "conditions": "Dans 5 Domino’s de Toulouse. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
+   "fin": null,
+   "verifieeLe": "2026-12-23T20:44:39+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
+    "officielle": true
    }
   }
  ],
