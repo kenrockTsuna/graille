@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T12:21:35+01:00",
+ "maj": "2026-12-25T13:26:35+01:00",
  "restos": [
   {
    "id": "dominos-31300",
@@ -170,6 +170,24 @@
   }
  ],
  "offres": [
+  {
+   "id": "krousty-shake-25-decembre",
+   "restoIds": [
+    "krousty-shake"
+   ],
+   "zone": "toulouse",
+   "titre": "2 Krousty L + 2 mini-canettes, aujourd’hui seulement",
+   "prixApres": 10,
+   "achete": "2 Krousty taille L, saveurs au choix",
+   "obtient": "Les 2 Krousty et 2 mini-canettes à 10 € en tout",
+   "conditions": "Valable uniquement le vendredi 25 décembre. Au 6 place du Languedoc, à Colomiers.",
+   "debut": "2026-12-25",
+   "fin": "2026-12-25",
+   "datePost": "2026-12-24",
+   "source": {
+    "url": "https://www.tiktok.com/@kroustyshake/video/7722875239725632801"
+   }
+  },
   {
    "id": "krousty-shake-happy-hour",
    "restoIds": [
@@ -367,7 +385,7 @@
     2
    ],
    "fin": null,
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -397,7 +415,7 @@
    "conditions": "Il faut avoir reçu le coupon du Colonel Club, le programme de fidélité KFC. Un seul coupon par membre sur toute la période. Pas en livraison. Dans la limite des stocks.",
    "debut": "2026-12-24",
    "fin": "2027-01-01",
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -426,7 +444,7 @@
    "obtient": "Au choix : Double Tenders BBQ, Crispy Deal Tenders ou Fish, 5 onion rings, 2 Tenders + 1 sauce, 3 Hot Wings ou 1 sundae",
    "conditions": "Réservé aux étudiants, dans les restaurants participants (aucun KFC de Toulouse ou alentours dans la liste des exclus). Pas en livraison ni en click & collect. Non cumulable.",
    "fin": null,
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -448,7 +466,7 @@
     1
    ],
    "fin": null,
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://commandes-bnwburger-toulouse.com/order/",
     "officielle": true
@@ -466,7 +484,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -484,7 +502,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-grande-bretagne_31300",
     "officielle": true
@@ -685,15 +703,15 @@
     "black-pearl"
    ],
    "zone": "toulouse",
-   "titre": "2 smash burgers + boisson",
+   "titre": "2 burgers + frites + boisson",
    "prixApres": 10,
    "achete": "La box",
-   "obtient": "2 smash burgers et 1 boisson",
-   "conditions": "Vue dans une vidéo du 25 novembre, tournée au 2 rue Paul Mériel. Pas d’autre condition annoncée.",
+   "obtient": "2 burgers (dont 1 au poulet dans la vidéo), des frites et 1 boisson",
+   "conditions": "Vue dans une vidéo du 6 décembre, au 2 rue Paul Mériel. Pas d’autre condition annoncée.",
    "fin": null,
-   "datePost": "2026-11-25",
+   "datePost": "2026-12-06",
    "source": {
-    "url": "https://www.tiktok.com/@black.pearl3134/video/7712207983194721575"
+    "url": "https://www.tiktok.com/@black.pearl3134/video/7716208757243415847"
    }
   },
   {
@@ -783,8 +801,9 @@
     4,
     5
    ],
+   "debut": "2026-12-28",
    "fin": null,
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.coyoteburgers.fr/",
     "officielle": true
@@ -802,7 +821,7 @@
    "obtient": "1 snack ou 1 dessert surprise",
    "conditions": "Première commande seulement, avec le code KDOB&W.",
    "fin": null,
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://commandes-bnwburger-toulouse.com/order/",
     "officielle": true
@@ -820,7 +839,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-narbonne_31400",
     "officielle": true
@@ -838,7 +857,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-bonnefoy_31500",
     "officielle": true
@@ -856,7 +875,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-lascrosses_31000",
     "officielle": true
@@ -878,7 +897,7 @@
    "obtient": "Le tout à 25 € à emporter, ou 30 € en livraison",
    "conditions": "Dans 5 Domino’s de Toulouse. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-24T12:08:20+01:00",
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -922,24 +941,6 @@
    }
   },
   {
-   "id": "ocrousti-menu",
-   "restoIds": [
-    "ocrousti-saint-simon",
-    "ocrousti-saint-michel"
-   ],
-   "zone": "toulouse",
-   "titre": "Menu poulet + accompagnement + boisson",
-   "prixApres": 6.9,
-   "achete": "1 menu",
-   "obtient": "1 cuisse, 3 pilons, 4 ailes, 2 saucisses, 2 tenders ou 1 donut (un seul choix), avec 1 accompagnement et 1 boisson de 33 cl",
-   "conditions": "Au 218 route de Saint-Simon et au 43 Grande Rue Saint-Michel. Pas de date de fin annoncée.",
-   "fin": null,
-   "datePost": "2026-12-21",
-   "source": {
-    "url": "https://www.tiktok.com/@ocroustipoulet_toulouse/video/7721694896486157607"
-   }
-  },
-  {
    "id": "krousty-sabaidi-etudiant",
    "restoIds": [
     "n2458144342"
@@ -966,7 +967,7 @@
    "titre": "Burger, tacos ou crousty + boisson",
    "prixApres": 7.5,
    "achete": "1 menu au choix",
-   "obtient": "1 burger, 1 tacos ou 1 crousty, avec 1 boisson",
+   "obtient": "1 burger, 1 tacos ou 1 crousty, avec 1 boisson. Une autre vidéo du 13 décembre montre le menu burger avec des frites",
    "conditions": "Au 36 boulevard Victor Hugo, à Colomiers. Une vidéo de novembre présentait le crousty taille M + canette à ce prix comme un menu étudiant : demande si c’est ouvert à tous.",
    "fin": null,
    "datePost": "2026-12-13",
@@ -989,6 +990,128 @@
    "datePost": "2026-12-07",
    "source": {
     "url": "https://www.tiktok.com/@pizza_spot_toulouse/video/7716623379280809255"
+   }
+  },
+  {
+   "id": "ofuzion-box",
+   "restoIds": [
+    "n14266792040"
+   ],
+   "zone": "toulouse",
+   "titre": "Box sandwich + burger ou riz crousty",
+   "prixApres": 9.9,
+   "achete": "1 box au choix : Tasty Crousty, DZ ou Maroc",
+   "obtient": "Tasty Crousty : riz crousty, sandwich curry et frites. DZ ou Maroc : 1 sandwich, 1 cheeseburger et des wings",
+   "conditions": "Boisson en plus pour 1 €. Au 3 rue Sirven. La vidéo ne donne pas de date de fin.",
+   "fin": null,
+   "datePost": "2026-12-03",
+   "source": {
+    "url": "https://www.tiktok.com/@ofuzion31/video/7715059203416575265"
+   }
+  },
+  {
+   "id": "bk-mercredi",
+   "restoIds": [
+    "w788123190",
+    "n5431176371",
+    "w1039006688",
+    "w213216608",
+    "n5561904290",
+    "w1028802619",
+    "n4508908946",
+    "n5431135039",
+    "w84380436",
+    "n614112341",
+    "n11055663955",
+    "w1031682374"
+   ],
+   "zone": "toulouse",
+   "titre": "Menu adulte + menu enfant",
+   "prixApres": 10,
+   "achete": "1 menu adulte moyen et 1 menu King Junior avec jouet",
+   "obtient": "Les 2 menus à 10 € en tout",
+   "conditions": "Le mercredi uniquement, avec le coupon « Mercredeal » de l’appli Burger King (compte fidélité Kingdom, 2 coupons à 10 € par compte). Hors menus Masters, XXL, Double, Bon et Pas Cher et éditions limitées. Non cumulable avec d’autres offres.",
+   "jours": [
+    3
+   ],
+   "fin": null,
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
+   "source": {
+    "url": "https://www.burgerking.fr/page/mercredeal-famille",
+    "officielle": true
+   }
+  },
+  {
+   "id": "bk-etudiant",
+   "restoIds": [
+    "w788123190",
+    "n5431176371",
+    "w1039006688",
+    "w213216608",
+    "n5561904290",
+    "w1028802619",
+    "n4508908946",
+    "n5431135039",
+    "w84380436",
+    "n614112341",
+    "n11055663955",
+    "w1031682374"
+   ],
+   "zone": "toulouse",
+   "titre": "Étudiants : le 2e burger à petit prix",
+   "prixApres": 2,
+   "achete": "1 menu",
+   "obtient": "1 deuxième burger identique pour 2 € de plus",
+   "conditions": "Réservé aux étudiants, avec le coupon « Le Bon Bail » de l’appli Burger King (compte fidélité Kingdom). 1 fois par jour. Hors éditions limitées et Masters, hors Uber Eats, Deliveroo et autres. Justificatif possible. Non cumulable, dans la limite des stocks.",
+   "fin": null,
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
+   "source": {
+    "url": "https://www.burgerking.fr/page/offre-etudiante",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-2-large",
+   "restoIds": [
+    "n6297653187",
+    "dominos-31300",
+    "n803343361",
+    "n7750252526",
+    "n773935839"
+   ],
+   "zone": "toulouse",
+   "titre": "2 pizzas Large + accompagnement + boisson",
+   "prixApres": 30,
+   "achete": "2 pizzas Large, 1 accompagnement et 1 boisson",
+   "obtient": "Le tout à 30 € à emporter, ou 35 € en livraison",
+   "conditions": "Dans 5 Domino’s de Toulouse. Boisson de 1,25 L ou 1,5 L. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
+   "fin": null,
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
+    "officielle": true
+   }
+  },
+  {
+   "id": "dominos-3-medium",
+   "restoIds": [
+    "n6297653187",
+    "dominos-31300",
+    "n803343361",
+    "n7750252526",
+    "n773935839"
+   ],
+   "zone": "toulouse",
+   "titre": "3 pizzas Medium + 2 accompagnements + boisson",
+   "prixApres": 35,
+   "achete": "3 pizzas Medium, 2 accompagnements et 1 boisson",
+   "obtient": "Le tout à 35 € à emporter, ou 40 € en livraison",
+   "conditions": "Dans 5 Domino’s de Toulouse. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
+   "fin": null,
+   "verifieeLe": "2026-12-25T13:26:35+01:00",
+   "source": {
+    "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
+    "officielle": true
    }
   }
  ],
