@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T09:45:23+01:00",
+ "maj": "2026-12-30T09:58:13+01:00",
  "restos": [
   {
    "id": "dominos-31300",
@@ -199,9 +199,55 @@
    "lat": 43.609865,
    "lon": 1.44249,
    "adresse": "9 rue Merly, Toulouse"
+  },
+  {
+   "id": "baitcha-colomiers",
+   "nom": "Baitcha",
+   "types": [
+    "crousty",
+    "autres"
+   ],
+   "lat": 43.59865,
+   "lon": 1.31809,
+   "adresse": "6 allée de Sisteron, Colomiers"
   }
  ],
  "offres": [
+  {
+   "id": "baitcha-xl-prix-m",
+   "restoIds": [
+    "baitcha",
+    "baitcha-colomiers"
+   ],
+   "zone": "toulouse",
+   "titre": "Tous les plats XL au prix du M",
+   "accroche": "XL au prix du M",
+   "achete": "1 plat au choix en taille XL",
+   "obtient": "Le plat XL au prix de la taille M",
+   "conditions": "Jusqu’au 31 décembre inclus, à Toulouse et à Colomiers : sur place, à emporter et sur leurs plateformes de livraison. La publication ne donne pas les prix.",
+   "fin": "2026-12-31",
+   "datePost": "2026-12-21",
+   "source": {
+    "url": "https://www.instagram.com/baitcha_officiel/p/DhNa-h9N3Dm/"
+   }
+  },
+  {
+   "id": "pomozza-dessert",
+   "restoIds": [
+    "n13381090825"
+   ],
+   "zone": "toulouse",
+   "titre": "1 dessert offert en montrant leur vidéo",
+   "accroche": "1 dessert offert",
+   "achete": "Montre leur vidéo du 28 décembre au restaurant",
+   "obtient": "1 dessert offert",
+   "conditions": "Au 122 avenue Frédéric Estèbe. La vidéo dit « dans le mois », sans date précise, et ne donne ni achat minimum ni choix de dessert : demande avant de commander.",
+   "fin": null,
+   "datePost": "2026-12-28",
+   "source": {
+    "url": "https://www.tiktok.com/@pomozza/video/7724400978560142625"
+   }
+  },
   {
    "id": "crousty-one-3-euros",
    "restoIds": [
@@ -232,7 +278,7 @@
    "obtient": "15 % de réduction avec le code CROUSTY15",
    "conditions": "Première commande seulement, dans l’application. Le site ne donne ni minimum d’achat ni date de fin. À Toulouse : 28 boulevard de Strasbourg.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://croustyone.com/",
     "officielle": true
@@ -353,7 +399,7 @@
    "accroche": "1 dessert offert",
    "achete": "1 Krousty XL",
    "obtient": "Au choix : 1 bubble tea, 1 tiramisu ou 1 Pasta Nut (crêpes en tagliatelles, Nutella et spéculoos)",
-   "conditions": "Du lundi au jeudi, de 14 h à 18 h, pendant les vacances de Noël.",
+   "conditions": "Du lundi au jeudi, de 14 h à 18 h, pendant les vacances de Noël. Dernière semaine, d’après leur vidéo du 29 décembre.",
    "jours": [
     1,
     2,
@@ -361,9 +407,9 @@
     4
    ],
    "fin": "2027-01-03",
-   "datePost": "2026-12-20",
+   "datePost": "2026-12-29",
    "source": {
-    "url": "https://www.tiktok.com/@kroustyshake/video/7721379933590785313"
+    "url": "https://www.tiktok.com/@kroustyshake/video/7724711701186120999"
    }
   },
   {
@@ -498,23 +544,6 @@
    }
   },
   {
-   "id": "crousty-bao-ouverture",
-   "restoIds": [
-    "crousty-bao-pargaminieres"
-   ],
-   "zone": "toulouse",
-   "titre": "Riz crousty M + boisson",
-   "prixApres": 6.5,
-   "achete": "1 riz crousty taille M et 1 boisson",
-   "obtient": "Le tout à 6,50 €, ou 9 € en taille L",
-   "conditions": "Offre d’ouverture du restaurant de la rue Pargaminières, annoncée fin novembre.",
-   "fin": null,
-   "datePost": "2026-11-29",
-   "source": {
-    "url": "https://www.tiktok.com/@crousty_bao/video/7713608376827104551"
-   }
-  },
-  {
    "id": "kfc-mardi",
    "restoIds": [
     "n7020605612",
@@ -540,7 +569,7 @@
     2
    ],
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -570,7 +599,7 @@
    "conditions": "Il faut avoir reçu le coupon du Colonel Club, le programme de fidélité KFC. Un seul coupon par membre sur toute la période. Pas en livraison. Dans la limite des stocks.",
    "debut": "2026-12-24",
    "fin": "2027-01-01",
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -599,7 +628,7 @@
    "obtient": "Au choix : Double Tenders BBQ, Crispy Deal Tenders ou Fish, 5 onion rings, 2 Tenders + 1 sauce, 3 Hot Wings ou 1 sundae",
    "conditions": "Réservé aux étudiants, dans les restaurants participants (aucun KFC de Toulouse ou alentours dans la liste des exclus). Pas en livraison ni en click & collect. Non cumulable.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -628,7 +657,7 @@
    "obtient": "1 Crispy Burger avec 2 Tenders et 1 sauce, ou 1 Crispy Burger Spicy avec 3 Hot Wings. Dans les deux cas : 1 grande frite, 3 beignets de fromage et 1 boisson",
    "conditions": "Dans les restaurants participants, hors autoroute : KFC n’en donne pas la liste. Avec un burger Tower à la place, la box est à 13 €. Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.kfc.fr/conditions-offre",
     "officielle": true
@@ -650,7 +679,7 @@
     1
    ],
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://commandes-bnwburger-toulouse.com/order/",
     "officielle": true
@@ -668,7 +697,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -686,7 +715,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-grande-bretagne_31300",
     "officielle": true
@@ -707,25 +736,6 @@
    "datePost": "2026-12-26",
    "source": {
     "url": "https://www.tiktok.com/@blackandwhiteburger.31/video/7723558242965589281"
-   }
-  },
-  {
-   "id": "boum-mardi",
-   "restoIds": [
-    "w74687870",
-    "n2724392237"
-   ],
-   "zone": "toulouse",
-   "titre": "Box de ouf : 2 burgers + 1 roll + frites + 2 Pepsi",
-   "prixApres": 9.9,
-   "achete": "1 box, nouvelle édition",
-   "obtient": "2 burgers « Giant Cordon », 1 chicken roll, 1 frites aux oignons frits et 2 mini canettes de Pepsi Cherry",
-   "conditions": "Le mardi 29 décembre seulement, chez Boum aux Pradettes (220 route de Saint-Simon) et à Aucamville (327 avenue des États-Unis). Les horaires ne sont pas précisés.",
-   "debut": "2026-12-29",
-   "fin": "2026-12-29",
-   "datePost": "2026-12-28",
-   "source": {
-    "url": "https://www.tiktok.com/@boumchickentoulouse/video/7724343514296831271"
    }
   },
   {
@@ -884,12 +894,12 @@
    "titre": "Deal Box",
    "prixApres": 10,
    "achete": "1 Deal Box",
-   "obtient": "1 crousty original, 3 wings, des potatoes et 2 sauces (crousty curry et barbecue)",
-   "conditions": "Annoncée dans tous les Crousty Game de France, sans date de fin. À Toulouse : 17 rue du Taur.",
+   "obtient": "1 crousty original, 3 wings et 2 sauces (crousty curry et barbecue). Base au choix : riz, coquillettes ou potatoes",
+   "conditions": "La base potatoes coûte 0,50 € de plus. Annoncée par l’enseigne sans date de fin. À Toulouse : 17 rue du Taur.",
    "fin": null,
-   "datePost": "2026-12-27",
+   "datePost": "2026-12-29",
    "source": {
-    "url": "https://www.tiktok.com/@croustygame/video/7723937012339821863"
+    "url": "https://www.tiktok.com/@croustygame/video/7724680496050916641"
    }
   },
   {
@@ -919,11 +929,11 @@
    "prixApres": 11,
    "achete": "1 box",
    "obtient": "Dans une vidéo du 18 décembre : 1 burger, des frites, un accompagnement et 1 boisson",
-   "conditions": "Au 9 rue Mespoul (métro Palais de Justice). Le restaurant annonce toujours la box à 11 € le 26 décembre, sans détailler ce qu’elle contient ni donner de date de fin.",
+   "conditions": "Au 9 rue Mespoul (métro Palais de Justice). Le restaurant annonce toujours la box à 11 € le 29 décembre, et une plus grosse à 15 €, sans détailler ce qu’elles contiennent ni donner de date de fin.",
    "fin": null,
-   "datePost": "2026-12-26",
+   "datePost": "2026-12-29",
    "source": {
-    "url": "https://www.tiktok.com/@the911fastfood/video/7723715728897068327"
+    "url": "https://www.tiktok.com/@the911fastfood/video/7724812568694394145"
    }
   },
   {
@@ -947,7 +957,7 @@
    ],
    "debut": "2026-12-28",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.coyoteburgers.fr/",
     "officielle": true
@@ -965,7 +975,7 @@
    "obtient": "1 snack ou 1 dessert surprise",
    "conditions": "Première commande seulement, avec le code KDOB&W.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://commandes-bnwburger-toulouse.com/order/",
     "officielle": true
@@ -983,7 +993,7 @@
    "obtient": "5 € de réduction avec le code WELCOME",
    "conditions": "Il faut créer un compte fidélité au moment de commander sur leur site. Leur TikTok annonce un minimum de 20 €. Au 104 avenue de Muret. Fermé le lundi et le 31 décembre.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://goodprotein.fr/",
     "officielle": true
@@ -1001,7 +1011,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-narbonne_31400",
     "officielle": true
@@ -1019,7 +1029,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-bonnefoy_31500",
     "officielle": true
@@ -1037,7 +1047,7 @@
    "obtient": "Le tout à 20 € à emporter, ou 25 € en livraison",
    "conditions": "Uniquement dans ce Domino's.",
    "fin": "2028-01-01",
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-lascrosses_31000",
     "officielle": true
@@ -1059,7 +1069,7 @@
    "obtient": "Le tout à 25 € à emporter, ou 30 € en livraison",
    "conditions": "Dans 5 Domino’s de Toulouse. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -1197,7 +1207,7 @@
     3
    ],
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.burgerking.fr/page/mercredeal-famille",
     "officielle": true
@@ -1226,7 +1236,7 @@
    "obtient": "1 deuxième burger identique pour 2 € de plus",
    "conditions": "Réservé aux étudiants, avec le coupon « Le Bon Bail » de l’appli Burger King (compte fidélité Kingdom). 1 fois par jour. Hors éditions limitées et Masters, hors Uber Eats, Deliveroo et autres. Justificatif possible. Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.burgerking.fr/page/offre-etudiante",
     "officielle": true
@@ -1248,7 +1258,7 @@
    "obtient": "Le tout à 30 € à emporter, ou 35 € en livraison",
    "conditions": "Dans 5 Domino’s de Toulouse. Boisson de 1,25 L ou 1,5 L. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -1270,7 +1280,7 @@
    "obtient": "Le tout à 35 € à emporter, ou 40 € en livraison",
    "conditions": "Dans 5 Domino’s de Toulouse. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -1292,7 +1302,7 @@
    "obtient": "Le tout à 45 € à emporter, ou 50 € en livraison",
    "conditions": "Dans 5 Domino’s de Toulouse. Boisson de 1,25 L ou 1,5 L. Hors suppléments et hors gammes « Toujours Plus », « Crée ta pizza » et « Double Kiff ». Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -1324,8 +1334,8 @@
    "titre": "Étudiants : menu à petit prix",
    "prixApres": 7.5,
    "achete": "1 menu étudiant",
-   "obtient": "Le menu étudiant à 7,50 €. Son contenu n’est pas précisé",
-   "conditions": "Réservé aux étudiants, du lundi au vendredi. Au 9 rue Merly, en face du lycée Ozenne. Annoncé le 30 novembre par une personne de l’équipe de Sizzle.",
+   "obtient": "Le menu à 7,50 €, avec 1 burger ou 1 sandwich au choix",
+   "conditions": "Réservé aux étudiants, du lundi au vendredi. Au 9 rue Merly, en face du lycée Ozenne. Annoncé le 3 décembre par une personne de l’équipe de Sizzle.",
    "jours": [
     1,
     2,
@@ -1334,9 +1344,9 @@
     5
    ],
    "fin": null,
-   "datePost": "2026-11-30",
+   "datePost": "2026-12-03",
    "source": {
-    "url": "https://www.tiktok.com/@iiooyeli/video/7713987056275311911"
+    "url": "https://www.tiktok.com/@iiooyeli/video/7715123234215038247"
    }
   },
   {
@@ -1352,7 +1362,7 @@
    "obtient": "Les 2 pizzas à partir de 14,45 €, ou 3 pizzas à partir de 22,95 €",
    "conditions": "Aux Domino’s Chaubet et Bonnefoy. En livraison : 2 pizzas à partir de 20,45 €. Prix conseillés, qui montent selon les pizzas choisies. Hors suppléments, « Double Kiff », « Crée ta pizza » et fondues. Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
@@ -1405,7 +1415,7 @@
    "obtient": "Le tout à partir de 11,45 €, ou 2 pizzas et 2 accompagnements à partir de 19,45 €",
    "conditions": "Aux Domino’s Chaubet et Bonnefoy, à emporter seulement. Prix conseillés, qui montent selon les pizzas choisies. Hors suppléments, « Double Kiff », « Crée ta pizza » et fondues. Non cumulable, dans la limite des stocks.",
    "fin": null,
-   "verifieeLe": "2026-12-29T09:45:23+01:00",
+   "verifieeLe": "2026-12-30T09:58:13+01:00",
    "source": {
     "url": "https://www.dominos.fr/offres/toulouse-chaubet_31500",
     "officielle": true
